@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.lepontneuf/trtq-prices",
+  "title": "TRTq Prices",
+  "description": "Search US TRT and ED telehealth fees, pharmacy networks and price history with dated sources.",
+  "repository": {
+    "url": "https://github.com/lepontneuf/trtq-prices",
+    "source": "github"
+  },
+  "websiteUrl": "https://trtq.org/price-data",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://trtq.org/api/mcp"
+    }
+  ]
+}

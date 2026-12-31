@@ -1,0 +1,225 @@
+{
+  "info": {
+    "name": "TRTq public prices",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Search TRT charges",
+      "request": {
+        "method": "GET",
+        "url": "https://trtq.org/api/quotes?service=TRT&limit=3"
+      }
+    },
+    {
+      "name": "Initialize",
+      "request": {
+        "method": "POST",
+        "url": "https://trtq.org/api/mcp",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json, text/event-stream"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 1,\n  \"method\": \"initialize\",\n  \"params\": {\n    \"protocolVersion\": \"2025-11-25\",\n    \"capabilities\": {},\n    \"clientInfo\": {\n      \"name\": \"trtq-example\",\n      \"version\": \"1\"\n    }\n  }\n}\n"
+        }
+      }
+    },
+    {
+      "name": "List tools",
+      "request": {
+        "method": "POST",
+        "url": "https://trtq.org/api/mcp",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json, text/event-stream"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 2,\n  \"method\": \"tools/list\",\n  \"params\": {}\n}\n"
+        }
+      }
+    },
+    {
+      "name": "search_trtq_prices",
+      "request": {
+        "method": "POST",
+        "url": "https://trtq.org/api/mcp",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json, text/event-stream"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 3,\n  \"method\": \"tools/call\",\n  \"params\": {\n    \"name\": \"search_trtq_prices\",\n    \"arguments\": {\n      \"service\": \"ED\",\n      \"limit\": 3\n    }\n  }\n}\n"
+        }
+      }
+    },
+    {
+      "name": "compare_providers",
+      "request": {
+        "method": "POST",
+        "url": "https://trtq.org/api/mcp",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json, text/event-stream"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 4,\n  \"method\": \"tools/call\",\n  \"params\": {\n    \"name\": \"compare_providers\",\n    \"arguments\": {\n      \"providers\": [\n        \"gala\",\n        \"trt-kingdom\"\n      ],\n      \"service\": \"TRT\"\n    }\n  }\n}\n"
+        }
+      }
+    },
+    {
+      "name": "get_provider_details",
+      "request": {
+        "method": "POST",
+        "url": "https://trtq.org/api/mcp",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json, text/event-stream"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 5,\n  \"method\": \"tools/call\",\n  \"params\": {\n    \"name\": \"get_provider_details\",\n    \"arguments\": {\n      \"provider\": \"gala\"\n    }\n  }\n}\n"
+        }
+      }
+    },
+    {
+      "name": "find_pharmacies",
+      "request": {
+        "method": "POST",
+        "url": "https://trtq.org/api/mcp",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json, text/event-stream"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 6,\n  \"method\": \"tools/call\",\n  \"params\": {\n    \"name\": \"find_pharmacies\",\n    \"arguments\": {\n      \"provider\": \"bluechew\"\n    }\n  }\n}\n"
+        }
+      }
+    },
+    {
+      "name": "get_medication_prices",
+      "request": {
+        "method": "POST",
+        "url": "https://trtq.org/api/mcp",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json, text/event-stream"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 7,\n  \"method\": \"tools/call\",\n  \"params\": {\n    \"name\": \"get_medication_prices\",\n    \"arguments\": {\n      \"drug\": \"sildenafil\"\n    }\n  }\n}\n"
+        }
+      }
+    },
+    {
+      "name": "calculate_treatment_cost",
+      "request": {
+        "method": "POST",
+        "url": "https://trtq.org/api/mcp",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json, text/event-stream"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 8,\n  \"method\": \"tools/call\",\n  \"params\": {\n    \"name\": \"calculate_treatment_cost\",\n    \"arguments\": {\n      \"quote_id\": \"plexusdx-e0ae4c6b567d0b\"\n    }\n  }\n}\n"
+        }
+      }
+    },
+    {
+      "name": "get_price_history",
+      "request": {
+        "method": "POST",
+        "url": "https://trtq.org/api/mcp",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json, text/event-stream"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 9,\n  \"method\": \"tools/call\",\n  \"params\": {\n    \"name\": \"get_price_history\",\n    \"arguments\": {\n      \"quote_id\": \"plexusdx-e0ae4c6b567d0b\"\n    }\n  }\n}\n"
+        }
+      }
+    },
+    {
+      "name": "get_price_index",
+      "request": {
+        "method": "POST",
+        "url": "https://trtq.org/api/mcp",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json, text/event-stream"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 10,\n  \"method\": \"tools/call\",\n  \"params\": {\n    \"name\": \"get_price_index\",\n    \"arguments\": {\n      \"service\": \"ED\"\n    }\n  }\n}\n"
+        }
+      }
+    }
+  ]
+}

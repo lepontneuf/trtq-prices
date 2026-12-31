@@ -1,0 +1,30 @@
+{
+  "aid": "trtq.org:prices",
+  "name": "TRTq",
+  "description": "US telehealth charges for TRT and ED, including terms, sources and unknown amounts. Values in US cents. For research only.",
+  "url": "https://trtq.org/apis.json",
+  "created": "2026-12-31",
+  "modified": "2026-12-31",
+  "specificationVersion": "0.25",
+  "apis": [
+    {
+      "name": "TRTq public prices",
+      "description": "US telehealth charges for TRT and ED, including terms, sources and unknown amounts. Values in US cents. For research only.",
+      "baseURL": "https://trtq.org/api/quotes",
+      "properties": [
+        {
+          "type": "OpenAPI",
+          "url": "https://trtq.org/openapi.json"
+        },
+        {
+          "type": "Documentation",
+          "url": "https://trtq.org/price-data"
+        },
+        {
+          "type": "MCP",
+          "url": "https://trtq.org/api/mcp"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "TRTq public prices",
+    "version": "1.0.0",
+    "description": "US telehealth charges for TRT and ED, including terms, sources and unknown amounts. Values in US cents. For research only."
+  },
+  "servers": [
+    {
+      "url": "https://trtq.org"
+    }
+  ],
+  "paths": {
+    "/api/quotes": {
+      "get": {
+        "operationId": "search_trtq_prices",
+        "summary": "Search published quotes",
+        "parameters": [
+          {
+            "name": "provider",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "alpha-md",
+                "bluechew",
+                "clevir-health",
+                "feel30",
+                "gala",
+                "henry",
+                "hims",
+                "hone-health",
+                "lemonaid",
+                "male-excel",
+                "oak-longevity",
+                "plexusdx",
+                "ro",
+                "strut-health",
+                "taurus-meds",
+                "trt-kingdom",
+                "trt-nation"
+              ]
+            }
+          },
+          {
+            "name": "service",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "ED",
+                "TRT"
+              ]
+            }
+          },
+          {
+            "name": "state",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "AK",
+                "AL",
+                "AR",
+                "AZ",
+                "CA",
+                "CO",
+                "CT",
+                "DC",
+                "DE",
+                "FL",
+                "GA",
+                "HI",
+                "IA",
+                "ID",
+                "IL",
+                "IN",
+                "KS",
+                "KY",
+                "LA",
+                "MA",
+                "MD",
+                "ME",
+                "MI",
+                "MN",
+                "MO",
+                "MS",
+                "MT",
+                "NC",
+                "ND",
+                "NE",
+                "NH",
+                "NJ",
+                "NM",
+                "NV",
+                "NY",
+                "OH",
+                "OK",
+                "OR",
+                "PA",
+                "RI",
+                "SC",
+                "SD",
+                "TN",
+                "TX",
+                "UT",
+                "VA",
+                "VT",
+                "WA",
+                "WI",
+                "WV",
+                "WY"
+              ],
+              "description": "Require published inclusion for this program. Unknown and excluded programs are omitted."
+            }
+          },
+          {
+            "name": "unit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "3 months",
+                "30 days",
+                "6 months",
+                "90 days",
+                "dose",
+                "month",
+                "once",
+                "panel",
+                "pill",
+                "quarter",
+                "use"
+              ]
+            }
+          },
+          {
+            "name": "drug",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "sildenafil",
+                "tadalafil",
+                "testosterone"
+              ]
+            }
+          },
+          {
+            "name": "strength_mg",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "number",
+              "minimum": 0.01,
+              "maximum": 1000,
+              "description": "Published product strength only."
+            }
+          },
+          {
+            "name": "pharmacy",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "AnazaoHealth Corporation",
+                "Apostrophe Pharmacy LLC",
+                "CostPlus",
+                "Curexa",
+                "Empower Pharmacy",
+                "Hallandale Pharmacy",
+                "Meds Health LLC",
+                "National Treatment Delivery & Care LLC",
+                "Strive Specialties, Inc.",
+                "VIOS Compounding",
+                "VitaScripts Pharmacy",
+                "XeCare LLC"
+              ],
+              "description": "Provider network only. Does not confirm a dispensing assignment."
+            }
+          },
+          {
+            "name": "max_cents",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 10000000
+            }
+          },
+          {
+            "name": "quote_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]{1,96}$",
+              "maxLength": 96
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 100000
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Dated matching listings",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "total": {
+                      "type": "integer"
+                    },
+                    "records": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "quote_id": {
+                            "type": "string"
+                          },
+                          "cents": {
+                            "type": [
+                              "integer",
+                              "null"
+                            ]
+                          },
+                          "unit": {
+                            "type": [
+                              "string",
+                              "null"
+                            ]
+                          },
+                          "source": {
+                            "type": "string",
+                            "format": "uri"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid filter"
+          }
+        }
+      }
+    }
+  }
+}

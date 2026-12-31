@@ -1,0 +1,49 @@
+name: Refresh verified TRTq prices
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '12 10 * * *'
+permissions:
+  contents: read
+concurrency: trtq-prices
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 refresh.py
+          git add trtq-prices.json trtq-prices.csv
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Refresh verified pricing edition"
+            git push origin HEAD:main
+          fi
+  dataset:
+    needs: refresh
+    if: vars.TRTQ_DATASET_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - run: python3 refresh.py --local
+      - uses: huggingface/hub-sync@0a256d5f9129c1073dcd6ed93daf1a501cf98462
+        with:
+          github_repo_id: ${{ github.repository }}
+          huggingface_repo_id: trtq/trtq-prices
+          repo_type: dataset
+          trusted_publishing: true
+          delete_removed: false
+          include: |
+            trtq-prices.csv
+            trtq-prices.json
+      - run: python3 refresh.py --verify-hf
