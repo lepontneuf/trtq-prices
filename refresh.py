@@ -7,7 +7,8 @@ def require(ok):
         raise ValueError("Release validation failed")
 
 def fetch(url):
-    with urllib.request.urlopen(url, timeout=30) as response:
+    request = urllib.request.Request(url, headers={'User-Agent': 'TRTq-Prices/1.0 (+https://trtq.org/price-data)'})
+    with urllib.request.urlopen(request, timeout=30) as response:
         require(response.status == 200)
         blob = response.read(5000000)
         require(len(blob) < 5000000)
