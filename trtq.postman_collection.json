@@ -175,7 +175,7 @@
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 8,\n  \"method\": \"tools/call\",\n  \"params\": {\n    \"name\": \"calculate_treatment_cost\",\n    \"arguments\": {\n      \"quote_id\": \"plexusdx-e0ae4c6b567d0b\"\n    }\n  }\n}\n"
+          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 8,\n  \"method\": \"tools/call\",\n  \"params\": {\n    \"name\": \"calculate_treatment_cost\",\n    \"arguments\": {\n      \"quote_id\": \"plexusdx-70a062e9941374\"\n    }\n  }\n}\n"
         }
       }
     },
@@ -196,7 +196,7 @@
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 9,\n  \"method\": \"tools/call\",\n  \"params\": {\n    \"name\": \"get_price_history\",\n    \"arguments\": {\n      \"quote_id\": \"plexusdx-e0ae4c6b567d0b\"\n    }\n  }\n}\n"
+          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 9,\n  \"method\": \"tools/call\",\n  \"params\": {\n    \"name\": \"get_price_history\",\n    \"arguments\": {\n      \"quote_id\": \"plexusdx-70a062e9941374\"\n    }\n  }\n}\n"
         }
       }
     },

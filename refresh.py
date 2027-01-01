@@ -1,5 +1,5 @@
 """Check the two canonical downloads together before replacing either."""
-import csv, io, json, pathlib, re, sys, urllib.request, datetime
+import hashlib, csv, io, json, pathlib, re, sys, urllib.request, datetime
 from urllib.parse import urlsplit
 
 def require(ok):
@@ -32,16 +32,19 @@ writer=csv.writer(out, quoting=csv.QUOTE_ALL)
 keys=list(old['records'][0])
 writer.writerow(keys)
 for row in rows:
-    require(list(row)==keys and row['edition']==data['edition'] and row['checked']==data['checked'])
+    require(list(row)==keys and row['edition']==data['edition'] and datetime.date.fromisoformat(row['checked']) <= datetime.date.fromisoformat(data['checked']))
     require(re.fullmatch('[a-z0-9-]+',row['provider']) and row['review']=='https://trtq.org/review-'+row['provider'])
     require(re.fullmatch(re.escape(row['provider'])+'-[a-f0-9]{14}',row['quote_id']))
+    identity=json.dumps([row[k] for k in ('service','item','scope','unit','count')],ensure_ascii=False,separators=(',',':'))
+    suffix=hashlib.sha256(identity.encode()).hexdigest()[:14]
+    require(row['quote_id']==row['provider']+'-'+suffix)
     require(row['citation']=='https://trtq.org/research-data/quotes-'+data['edition']+'.json#'+row['quote_id'])
     url=urlsplit(row['source'])
     require(url.scheme=='https' and url.hostname and not url.username and not url.query)
     for k in ('cents','first_payment_cents','per_item_cents','count'):
         require(row[k] is None or type(row[k]) is int and 0<=row[k]<=10000000)
     values=[' | '.join(x) if isinstance(x,list) else '' if x is None else str(x) for x in row.values()]
-    require(all(not re.search(r'^[\s=+@-]|@|[<>\r\n]|/Users/|/home/|github_pat_|ghp_|PRIVATE KEY|(?:\d[ -]?){10}',v.replace(data['edition'],'').replace('articles/40161781101335-', 'articles/-'),re.I) for v in values))
+    require(all(not re.search(r'^[\s=+@-]|@|[<>\r\n]|/Users/|/home/|github_pat_|ghp_|PRIVATE KEY|(?:\d[ -]?){10}',v.replace(data['edition'],'').replace('articles/40161781101335-', 'articles/-'),re.I) for key,v in zip(keys,values) if key not in ('quote_id','citation')))
     writer.writerow(values)
 require(out.getvalue().encode()==raw[1])
 if verify:
