@@ -1,6 +1,6 @@
 # TRTq public prices
 
-US telehealth charges for testosterone replacement therapy and erectile dysfunction care. Published by [TRTq](https://trtq.org/price-data). For price research only. Do not send personal or medical information.
+US telehealth charges for testosterone replacement therapy, erectile dysfunction and menopause care. Published by [TRTq](https://trtq.org/price-data). For price research only. Do not send personal or medical information.
 
 [CSV](trtq-prices.csv) · [JSON](trtq-prices.json) · [API](https://trtq.org/api/quotes?service=ED) · [Embeds](https://trtq.org/widgets) · [Postman](trtq.postman_collection.json)
 

@@ -1,8 +1,86 @@
 {
-  "edition": "2027-01-01-07",
+  "edition": "2027-01-01-08",
   "checked": "2027-01-01",
   "currency": "USD",
   "records": [
+    {
+      "quote_id": "allara-122e1ca2a7f18b",
+      "provider": "allara",
+      "company": "Allara Health",
+      "service": "HRT",
+      "item": "Complete Care membership",
+      "kind": "membership",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 14900,
+      "unit": "month",
+      "count": null,
+      "scope": "Monthly self-pay program · Medical and nutrition care",
+      "per_item_cents": null,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://www.allarahealth.com/lp/perimenopause",
+      "review": "https://trtq.org/review-allara",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#allara-122e1ca2a7f18b"
+    },
+    {
+      "quote_id": "alloy-f4033cf6132077",
+      "provider": "alloy",
+      "company": "Alloy",
+      "service": "HRT",
+      "item": "Estradiol patch",
+      "kind": "treatment",
+      "drugs": [
+        "estradiol"
+      ],
+      "strength_mg": null,
+      "cents": 10000,
+      "unit": "month",
+      "count": null,
+      "scope": "Billed every 3 months · One-time consultation $49",
+      "per_item_cents": null,
+      "first_payment_cents": null,
+      "network": [
+        "Curexa",
+        "BLEND Pharmacy",
+        "Gogo Pharmacy"
+      ],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://www.myalloy.com/solutions/estradiol-patch",
+      "review": "https://trtq.org/review-alloy",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#alloy-f4033cf6132077"
+    },
+    {
+      "quote_id": "alloy-f28bfcaeb92e76",
+      "provider": "alloy",
+      "company": "Alloy",
+      "service": "HRT",
+      "item": "Estradiol gel",
+      "kind": "treatment",
+      "drugs": [
+        "estradiol"
+      ],
+      "strength_mg": null,
+      "cents": 20997,
+      "unit": "3 months",
+      "count": null,
+      "scope": "90 packets with shipping · One-time consultation $49",
+      "per_item_cents": null,
+      "first_payment_cents": null,
+      "network": [
+        "Curexa",
+        "BLEND Pharmacy",
+        "Gogo Pharmacy"
+      ],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://www.myalloy.com/solutions/divigel-estradiol-gel-1",
+      "review": "https://trtq.org/review-alloy",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#alloy-f28bfcaeb92e76"
+    },
     {
       "quote_id": "alpha-md-4de007d1c89eb4",
       "provider": "alpha-md",
@@ -22,10 +100,10 @@
       "first_payment_cents": 117600,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.alphamd.org/",
       "review": "https://trtq.org/review-alpha-md",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#alpha-md-4de007d1c89eb4"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#alpha-md-4de007d1c89eb4"
     },
     {
       "quote_id": "alpha-md-2410cfd9f08597",
@@ -46,10 +124,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.alphamd.org/",
       "review": "https://trtq.org/review-alpha-md",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#alpha-md-2410cfd9f08597"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#alpha-md-2410cfd9f08597"
     },
     {
       "quote_id": "alpha-md-9405f3e1127a01",
@@ -70,10 +148,32 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.alphamd.org/",
       "review": "https://trtq.org/review-alpha-md",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#alpha-md-9405f3e1127a01"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#alpha-md-9405f3e1127a01"
+    },
+    {
+      "quote_id": "amsara-7660fd7ca98c48",
+      "provider": "amsara",
+      "company": "Amsara Health",
+      "service": "HRT",
+      "item": "Initial consultation",
+      "kind": "evaluation",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 27500,
+      "unit": "visit",
+      "count": null,
+      "scope": "45-minute visit in Florida · Pay per visit",
+      "per_item_cents": null,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://www.amsarahealth.com/hormone-replacement-therapy-florida/",
+      "review": "https://trtq.org/review-amsara",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#amsara-7660fd7ca98c48"
     },
     {
       "quote_id": "avono-f62fa0eb28b6e9",
@@ -94,10 +194,10 @@
       "first_payment_cents": 42600,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://avonohealth.com/treatments/testosterone-cream/",
       "review": "https://trtq.org/review-avono",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#avono-f62fa0eb28b6e9"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#avono-f62fa0eb28b6e9"
     },
     {
       "quote_id": "avono-5541107a31b232",
@@ -118,10 +218,10 @@
       "first_payment_cents": 21800,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://avonohealth.com/treatments/testosterone-cream/",
       "review": "https://trtq.org/review-avono",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#avono-5541107a31b232"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#avono-5541107a31b232"
     },
     {
       "quote_id": "avono-ef2fa0a0c8bb38",
@@ -140,10 +240,32 @@
       "first_payment_cents": 9900,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://avonohealth.com/treatments/testosterone-cream/",
       "review": "https://trtq.org/review-avono",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#avono-ef2fa0a0c8bb38"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#avono-ef2fa0a0c8bb38"
+    },
+    {
+      "quote_id": "balance-hormone-68220a8b3393c4",
+      "provider": "balance-hormone",
+      "company": "Balance Hormone & Wellness",
+      "service": "HRT",
+      "item": "Initial consultation",
+      "kind": "evaluation",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 30000,
+      "unit": "visit",
+      "count": null,
+      "scope": "60-minute visit in Tennessee · Cash pay",
+      "per_item_cents": null,
+      "first_payment_cents": 30000,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://balancehormonewellness.com/care-pricing/",
+      "review": "https://trtq.org/review-balance-hormone",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#balance-hormone-68220a8b3393c4"
     },
     {
       "quote_id": "bluechew-188e3a1fc0cd30",
@@ -168,10 +290,10 @@
         "Curexa"
       ],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://bluechew.com/blogs/lifestyle/bluechew-cost-what-you-need-to-know",
       "review": "https://trtq.org/review-bluechew",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#bluechew-188e3a1fc0cd30"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#bluechew-188e3a1fc0cd30"
     },
     {
       "quote_id": "bluechew-6777cb853d0b04",
@@ -196,10 +318,10 @@
         "Curexa"
       ],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://bluechew.com/blogs/lifestyle/bluechew-cost-what-you-need-to-know",
       "review": "https://trtq.org/review-bluechew",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#bluechew-6777cb853d0b04"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#bluechew-6777cb853d0b04"
     },
     {
       "quote_id": "bluechew-83db9257a3063d",
@@ -224,10 +346,10 @@
         "Curexa"
       ],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://bluechew.com/blogs/lifestyle/bluechew-cost-what-you-need-to-know",
       "review": "https://trtq.org/review-bluechew",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#bluechew-83db9257a3063d"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#bluechew-83db9257a3063d"
     },
     {
       "quote_id": "bluechew-a391ef8bd60d9a",
@@ -252,10 +374,10 @@
         "Curexa"
       ],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://bluechew.com/blogs/lifestyle/bluechew-cost-what-you-need-to-know",
       "review": "https://trtq.org/review-bluechew",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#bluechew-a391ef8bd60d9a"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#bluechew-a391ef8bd60d9a"
     },
     {
       "quote_id": "clevir-health-2ecde505106ccb",
@@ -281,10 +403,10 @@
         "Hallandale Pharmacy"
       ],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://clevirhealth.com/mens-trt/",
       "review": "https://trtq.org/review-clevir-health",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#clevir-health-2ecde505106ccb"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#clevir-health-2ecde505106ccb"
     },
     {
       "quote_id": "costrx-9dd5cf6ec78237",
@@ -305,10 +427,10 @@
       "first_payment_cents": 6100,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-9dd5cf6ec78237"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-9dd5cf6ec78237"
     },
     {
       "quote_id": "costrx-dd2156195390af",
@@ -329,10 +451,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-dd2156195390af"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-dd2156195390af"
     },
     {
       "quote_id": "costrx-aa5b8ec81fd9d8",
@@ -353,10 +475,10 @@
       "first_payment_cents": 6200,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-aa5b8ec81fd9d8"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-aa5b8ec81fd9d8"
     },
     {
       "quote_id": "costrx-12600a06b33d30",
@@ -377,10 +499,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-12600a06b33d30"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-12600a06b33d30"
     },
     {
       "quote_id": "costrx-84d59cc697ecb6",
@@ -401,10 +523,10 @@
       "first_payment_cents": 6200,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-84d59cc697ecb6"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-84d59cc697ecb6"
     },
     {
       "quote_id": "costrx-0cd063a53e0818",
@@ -425,10 +547,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-0cd063a53e0818"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-0cd063a53e0818"
     },
     {
       "quote_id": "costrx-b0de5d0be5d7ae",
@@ -449,10 +571,10 @@
       "first_payment_cents": 6200,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-b0de5d0be5d7ae"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-b0de5d0be5d7ae"
     },
     {
       "quote_id": "costrx-147b32daa47d1a",
@@ -473,10 +595,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-147b32daa47d1a"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-147b32daa47d1a"
     },
     {
       "quote_id": "costrx-232671542d8524",
@@ -497,10 +619,10 @@
       "first_payment_cents": 6300,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-232671542d8524"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-232671542d8524"
     },
     {
       "quote_id": "costrx-eee11a0d90c15f",
@@ -521,10 +643,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-eee11a0d90c15f"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-eee11a0d90c15f"
     },
     {
       "quote_id": "costrx-5db40a5afa611d",
@@ -545,10 +667,10 @@
       "first_payment_cents": 6300,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-5db40a5afa611d"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-5db40a5afa611d"
     },
     {
       "quote_id": "costrx-1797ac5ec4e79c",
@@ -569,10 +691,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-1797ac5ec4e79c"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-1797ac5ec4e79c"
     },
     {
       "quote_id": "costrx-5629fd081773f0",
@@ -593,10 +715,10 @@
       "first_payment_cents": 6400,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-5629fd081773f0"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-5629fd081773f0"
     },
     {
       "quote_id": "costrx-7890ba9263d00f",
@@ -617,10 +739,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-7890ba9263d00f"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-7890ba9263d00f"
     },
     {
       "quote_id": "costrx-a8c1f24273ef67",
@@ -641,10 +763,10 @@
       "first_payment_cents": 6400,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-a8c1f24273ef67"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-a8c1f24273ef67"
     },
     {
       "quote_id": "costrx-2079329dde08bc",
@@ -665,10 +787,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-2079329dde08bc"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-2079329dde08bc"
     },
     {
       "quote_id": "costrx-9539944abaf380",
@@ -689,10 +811,10 @@
       "first_payment_cents": 6800,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-9539944abaf380"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-9539944abaf380"
     },
     {
       "quote_id": "costrx-63f0a9190151c0",
@@ -713,10 +835,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-63f0a9190151c0"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-63f0a9190151c0"
     },
     {
       "quote_id": "costrx-84884ea56133e1",
@@ -737,10 +859,10 @@
       "first_payment_cents": 6800,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-84884ea56133e1"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-84884ea56133e1"
     },
     {
       "quote_id": "costrx-71cdf9d2b38fd4",
@@ -761,10 +883,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/sildenafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-71cdf9d2b38fd4"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-71cdf9d2b38fd4"
     },
     {
       "quote_id": "costrx-7b0fd0cd0436d4",
@@ -785,10 +907,10 @@
       "first_payment_cents": 6200,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/tadalafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-7b0fd0cd0436d4"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-7b0fd0cd0436d4"
     },
     {
       "quote_id": "costrx-54398d2cbbd26b",
@@ -809,10 +931,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/tadalafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-54398d2cbbd26b"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-54398d2cbbd26b"
     },
     {
       "quote_id": "costrx-e12a64e09e178e",
@@ -833,10 +955,10 @@
       "first_payment_cents": 6200,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/tadalafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-e12a64e09e178e"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-e12a64e09e178e"
     },
     {
       "quote_id": "costrx-c462c646b0a949",
@@ -857,10 +979,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/tadalafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-c462c646b0a949"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-c462c646b0a949"
     },
     {
       "quote_id": "costrx-094b59a954a716",
@@ -881,10 +1003,10 @@
       "first_payment_cents": 6200,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/tadalafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-094b59a954a716"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-094b59a954a716"
     },
     {
       "quote_id": "costrx-06dcd3d9961355",
@@ -905,10 +1027,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/tadalafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-06dcd3d9961355"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-06dcd3d9961355"
     },
     {
       "quote_id": "costrx-c316749637dd1f",
@@ -929,10 +1051,10 @@
       "first_payment_cents": 6400,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/tadalafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-c316749637dd1f"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-c316749637dd1f"
     },
     {
       "quote_id": "costrx-4b9b0391ce4052",
@@ -953,10 +1075,192 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://costrx.com/cost/tadalafil",
       "review": "https://trtq.org/review-costrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#costrx-4b9b0391ce4052"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-4b9b0391ce4052"
+    },
+    {
+      "quote_id": "costrx-4b251815e89657",
+      "provider": "costrx",
+      "company": "CostRx",
+      "service": "HRT",
+      "item": "Estradiol tablets",
+      "kind": "treatment",
+      "drugs": [
+        "estradiol"
+      ],
+      "strength_mg": null,
+      "cents": 4800,
+      "unit": "month",
+      "count": 30,
+      "scope": "30 tablets · 0.5, 1 or 2 mg · Provider review and shipping included",
+      "per_item_cents": 160,
+      "first_payment_cents": 4800,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://costrx.com/treatments/estradiol-oral",
+      "review": "https://trtq.org/review-costrx",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-4b251815e89657"
+    },
+    {
+      "quote_id": "costrx-43389c8db545ea",
+      "provider": "costrx",
+      "company": "CostRx",
+      "service": "HRT",
+      "item": "Estradiol tablets",
+      "kind": "treatment",
+      "drugs": [
+        "estradiol"
+      ],
+      "strength_mg": null,
+      "cents": 13680,
+      "unit": "3 months",
+      "count": 90,
+      "scope": "90 tablets · 0.5, 1 or 2 mg · Provider review and shipping included",
+      "per_item_cents": 152,
+      "first_payment_cents": 13680,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://costrx.com/treatments/estradiol-oral",
+      "review": "https://trtq.org/review-costrx",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-43389c8db545ea"
+    },
+    {
+      "quote_id": "costrx-e3a7dfc177ced3",
+      "provider": "costrx",
+      "company": "CostRx",
+      "service": "HRT",
+      "item": "Estradiol patch",
+      "kind": "treatment",
+      "drugs": [
+        "estradiol"
+      ],
+      "strength_mg": null,
+      "cents": 8100,
+      "unit": "month",
+      "count": null,
+      "scope": "4 weekly patches · 0.05 mg · Confirm first-order fees",
+      "per_item_cents": null,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://costrx.com/cost/estradiol-patch",
+      "review": "https://trtq.org/review-costrx",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#costrx-e3a7dfc177ced3"
+    },
+    {
+      "quote_id": "eastside-42c9042ce16d6b",
+      "provider": "eastside",
+      "company": "Eastside Menopause & Metabolism",
+      "service": "HRT",
+      "item": "Initial consultation",
+      "kind": "evaluation",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 50000,
+      "unit": "visit",
+      "count": null,
+      "scope": "Up to 60 minutes · WA and CA · Prepayment required",
+      "per_item_cents": null,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://www.eastsidemm.com/services",
+      "review": "https://trtq.org/review-eastside",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#eastside-42c9042ce16d6b"
+    },
+    {
+      "quote_id": "elektra-2cfbc933931960",
+      "provider": "elektra",
+      "company": "Elektra Health",
+      "service": "HRT",
+      "item": "First video visit",
+      "kind": "evaluation",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 24900,
+      "unit": "visit",
+      "count": null,
+      "scope": "30-minute consultation · 16 states · 15-minute follow-up $149",
+      "per_item_cents": null,
+      "first_payment_cents": 24900,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://www.elektrahealth.com/frequently-asked-questions/",
+      "review": "https://trtq.org/review-elektra",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#elektra-2cfbc933931960"
+    },
+    {
+      "quote_id": "elektra-025f89e016f81d",
+      "provider": "elektra",
+      "company": "Elektra Health",
+      "service": "HRT",
+      "item": "Follow-up visit",
+      "kind": "evaluation",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 14900,
+      "unit": "visit",
+      "count": null,
+      "scope": "15-minute video visit · Returning patients · 16 states",
+      "per_item_cents": null,
+      "first_payment_cents": 14900,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://www.elektrahealth.com/frequently-asked-questions/",
+      "review": "https://trtq.org/review-elektra",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#elektra-025f89e016f81d"
+    },
+    {
+      "quote_id": "essential-menopause-c9a8fdc0d87e4a",
+      "provider": "essential-menopause",
+      "company": "Essential Menopause Care",
+      "service": "HRT",
+      "item": "Initial consultation",
+      "kind": "evaluation",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 22500,
+      "unit": "visit",
+      "count": null,
+      "scope": "60-minute telehealth visit · Nurse practitioner visit",
+      "per_item_cents": null,
+      "first_payment_cents": 22500,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://essentialmenopausecare.com/telehealth-services-and-pricing/",
+      "review": "https://trtq.org/review-essential-menopause",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#essential-menopause-c9a8fdc0d87e4a"
+    },
+    {
+      "quote_id": "evernow-8f71ea26b5df32",
+      "provider": "evernow",
+      "company": "Evernow",
+      "service": "HRT",
+      "item": "Video visit",
+      "kind": "evaluation",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 15000,
+      "unit": "visit",
+      "count": null,
+      "scope": "Pay per visit · Insurance may cover visits",
+      "per_item_cents": null,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://www.evernow.com/faq",
+      "review": "https://trtq.org/review-evernow",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#evernow-8f71ea26b5df32"
     },
     {
       "quote_id": "feel30-6f5dd2116e2a7d",
@@ -977,10 +1281,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://feel30.com/feel30-vs-maleexcel",
       "review": "https://trtq.org/review-feel30",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#feel30-6f5dd2116e2a7d"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#feel30-6f5dd2116e2a7d"
     },
     {
       "quote_id": "feel30-d1d705f50a6fc9",
@@ -999,10 +1303,32 @@
       "first_payment_cents": 9900,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://feel30.com/feel30-vs-maleexcel",
       "review": "https://trtq.org/review-feel30",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#feel30-d1d705f50a6fc9"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#feel30-d1d705f50a6fc9"
+    },
+    {
+      "quote_id": "for-menopause-care-3ad544d560e869",
+      "provider": "for-menopause-care",
+      "company": "For Menopause Care",
+      "service": "HRT",
+      "item": "Initial consultation",
+      "kind": "evaluation",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 22500,
+      "unit": "visit",
+      "count": null,
+      "scope": "60-minute telehealth visit · Paid at booking",
+      "per_item_cents": null,
+      "first_payment_cents": 22500,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://www.marissacortesmendez.com/visitsandpricing",
+      "review": "https://trtq.org/review-for-menopause-care",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#for-menopause-care-3ad544d560e869"
     },
     {
       "quote_id": "forva-8e3418289f51a9",
@@ -1023,10 +1349,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.forvahealth.com/treatments/testosterone",
       "review": "https://trtq.org/review-forva",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#forva-8e3418289f51a9"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#forva-8e3418289f51a9"
     },
     {
       "quote_id": "forva-25c51744113c8f",
@@ -1047,10 +1373,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.forvahealth.com/treatments/testosterone",
       "review": "https://trtq.org/review-forva",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#forva-25c51744113c8f"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#forva-25c51744113c8f"
     },
     {
       "quote_id": "forva-479ec5fa8558e6",
@@ -1069,10 +1395,10 @@
       "first_payment_cents": 7900,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.forvahealth.com/treatments/testosterone",
       "review": "https://trtq.org/review-forva",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#forva-479ec5fa8558e6"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#forva-479ec5fa8558e6"
     },
     {
       "quote_id": "forva-dc3b1d4b66b3e4",
@@ -1091,10 +1417,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.forvahealth.com/treatments/testosterone",
       "review": "https://trtq.org/review-forva",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#forva-dc3b1d4b66b3e4"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#forva-dc3b1d4b66b3e4"
     },
     {
       "quote_id": "gala-46ac32b1034559",
@@ -1115,10 +1441,10 @@
       "first_payment_cents": 49700,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://galahealth.co/pricing",
       "review": "https://trtq.org/review-gala",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#gala-46ac32b1034559"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#gala-46ac32b1034559"
     },
     {
       "quote_id": "gala-3016aaaf55add4",
@@ -1139,10 +1465,10 @@
       "first_payment_cents": 82400,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://galahealth.co/pricing",
       "review": "https://trtq.org/review-gala",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#gala-3016aaaf55add4"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#gala-3016aaaf55add4"
     },
     {
       "quote_id": "gala-bb94fb91d2a913",
@@ -1161,10 +1487,10 @@
       "first_payment_cents": 5000,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://galahealth.co/pricing",
       "review": "https://trtq.org/review-gala",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#gala-bb94fb91d2a913"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#gala-bb94fb91d2a913"
     },
     {
       "quote_id": "gala-e9aebf5055fce2",
@@ -1185,10 +1511,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://galahealth.co/pricing",
       "review": "https://trtq.org/review-gala",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#gala-e9aebf5055fce2"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#gala-e9aebf5055fce2"
     },
     {
       "quote_id": "gala-39a49b0d9cad3e",
@@ -1209,10 +1535,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://galahealth.co/pricing",
       "review": "https://trtq.org/review-gala",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#gala-39a49b0d9cad3e"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#gala-39a49b0d9cad3e"
     },
     {
       "quote_id": "gala-b8acda5be36389",
@@ -1234,10 +1560,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://galahealth.co/pricing",
       "review": "https://trtq.org/review-gala",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#gala-b8acda5be36389"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#gala-b8acda5be36389"
     },
     {
       "quote_id": "gala-ac1e61465aac94",
@@ -1259,10 +1585,32 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://galahealth.co/pricing",
       "review": "https://trtq.org/review-gala",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#gala-ac1e61465aac94"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#gala-ac1e61465aac94"
+    },
+    {
+      "quote_id": "gennev-9058f58540eddf",
+      "provider": "gennev",
+      "company": "Gennev",
+      "service": "HRT",
+      "item": "First video visit",
+      "kind": "evaluation",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 25000,
+      "unit": "visit",
+      "count": null,
+      "scope": "30-minute consultation · 30-minute follow-up $199",
+      "per_item_cents": null,
+      "first_payment_cents": 25000,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://gennev.com/patients/insurance-pricing/",
+      "review": "https://trtq.org/review-gennev",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#gennev-9058f58540eddf"
     },
     {
       "quote_id": "goodrx-08c9a337042fd3",
@@ -1288,10 +1636,32 @@
         "Honeybee Health, Inc."
       ],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.goodrx.com/care/services/erectile-dysfunction",
       "review": "https://trtq.org/review-goodrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#goodrx-08c9a337042fd3"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#goodrx-08c9a337042fd3"
+    },
+    {
+      "quote_id": "heat-wave-a76c04992f85b5",
+      "provider": "heat-wave",
+      "company": "Heat Wave Health",
+      "service": "HRT",
+      "item": "Initial consultation",
+      "kind": "evaluation",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 32500,
+      "unit": "visit",
+      "count": null,
+      "scope": "One hour · written plan · No subscription required",
+      "per_item_cents": null,
+      "first_payment_cents": 32500,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://www.heatwavehealth.com/services",
+      "review": "https://trtq.org/review-heat-wave",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#heat-wave-a76c04992f85b5"
     },
     {
       "quote_id": "henry-aeb82f350192b4",
@@ -1312,10 +1682,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://henrymeds.com/legal/programs",
       "review": "https://trtq.org/review-henry",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#henry-aeb82f350192b4"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#henry-aeb82f350192b4"
     },
     {
       "quote_id": "henry-d9245719b8840d",
@@ -1334,10 +1704,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://henrymeds.com/legal/programs",
       "review": "https://trtq.org/review-henry",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#henry-d9245719b8840d"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#henry-d9245719b8840d"
     },
     {
       "quote_id": "henry-0c73469fb31f84",
@@ -1356,10 +1726,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://henrymeds.com/legal/programs",
       "review": "https://trtq.org/review-henry",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#henry-0c73469fb31f84"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#henry-0c73469fb31f84"
     },
     {
       "quote_id": "hims-618af7d0e4a75b",
@@ -1386,10 +1756,10 @@
         "Strive Specialties, Inc."
       ],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.hims.com/drugs/info/sildenafil",
       "review": "https://trtq.org/review-hims",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#hims-618af7d0e4a75b"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#hims-618af7d0e4a75b"
     },
     {
       "quote_id": "hone-health-3cb6afca79c841",
@@ -1408,10 +1778,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://help.honehealth.com/hc/en-us/articles/40161781101335-Hone-Health-Membership-Overview-Compare-Basic-Plus-Premium-Plans",
       "review": "https://trtq.org/review-hone-health",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#hone-health-3cb6afca79c841"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#hone-health-3cb6afca79c841"
     },
     {
       "quote_id": "hone-health-933160407b16b3",
@@ -1430,10 +1800,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://help.honehealth.com/hc/en-us/articles/40161781101335-Hone-Health-Membership-Overview-Compare-Basic-Plus-Premium-Plans",
       "review": "https://trtq.org/review-hone-health",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#hone-health-933160407b16b3"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#hone-health-933160407b16b3"
     },
     {
       "quote_id": "hone-health-71bf1e67d515f7",
@@ -1452,10 +1822,10 @@
       "first_payment_cents": 4500,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://help.honehealth.com/hc/en-us/articles/40161781101335-Hone-Health-Membership-Overview-Compare-Basic-Plus-Premium-Plans",
       "review": "https://trtq.org/review-hone-health",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#hone-health-71bf1e67d515f7"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#hone-health-71bf1e67d515f7"
     },
     {
       "quote_id": "hone-health-99cc57b965eeb5",
@@ -1474,10 +1844,32 @@
       "first_payment_cents": 6500,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://help.honehealth.com/hc/en-us/articles/40161781101335-Hone-Health-Membership-Overview-Compare-Basic-Plus-Premium-Plans",
       "review": "https://trtq.org/review-hone-health",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#hone-health-99cc57b965eeb5"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#hone-health-99cc57b965eeb5"
+    },
+    {
+      "quote_id": "hone-health-03039d155b1ce6",
+      "provider": "hone-health",
+      "company": "Hone Health",
+      "service": "HRT",
+      "item": "Compounded Bi-est cream",
+      "kind": "treatment",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 8000,
+      "unit": "month",
+      "count": null,
+      "scope": "Monthly medication rate · Membership costs extra",
+      "per_item_cents": null,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://honehealth.com/womens/menopause-treatment/",
+      "review": "https://trtq.org/review-hone-health",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#hone-health-03039d155b1ce6"
     },
     {
       "quote_id": "lemonaid-d50a9944ef0315",
@@ -1496,10 +1888,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.lemonaidhealth.com/services/erectile-dysfunction",
       "review": "https://trtq.org/review-lemonaid",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#lemonaid-d50a9944ef0315"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#lemonaid-d50a9944ef0315"
     },
     {
       "quote_id": "lemonaid-163b724f6d2ef0",
@@ -1518,10 +1910,10 @@
       "first_payment_cents": 2500,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.lemonaidhealth.com/services/erectile-dysfunction",
       "review": "https://trtq.org/review-lemonaid",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#lemonaid-163b724f6d2ef0"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#lemonaid-163b724f6d2ef0"
     },
     {
       "quote_id": "loderx-9d1f8f9c5472c7",
@@ -1542,10 +1934,10 @@
       "first_payment_cents": 41700,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://loderx.com/trt",
       "review": "https://trtq.org/review-loderx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#loderx-9d1f8f9c5472c7"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#loderx-9d1f8f9c5472c7"
     },
     {
       "quote_id": "magnusrx-d4bcd520df753b",
@@ -1566,10 +1958,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://magnusrx.org/treatments",
       "review": "https://trtq.org/review-magnusrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#magnusrx-d4bcd520df753b"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#magnusrx-d4bcd520df753b"
     },
     {
       "quote_id": "magnusrx-657c0b25091c4b",
@@ -1590,10 +1982,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://magnusrx.org/treatments",
       "review": "https://trtq.org/review-magnusrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#magnusrx-657c0b25091c4b"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#magnusrx-657c0b25091c4b"
     },
     {
       "quote_id": "male-excel-420540f3f218fc",
@@ -1612,10 +2004,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://maleexcel.com/treatments/hrt-costs/",
       "review": "https://trtq.org/review-male-excel",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#male-excel-420540f3f218fc"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#male-excel-420540f3f218fc"
     },
     {
       "quote_id": "male-excel-4c658d375f48af",
@@ -1634,10 +2026,10 @@
       "first_payment_cents": 94800,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://maleexcel.com/treatments/hrt-costs/",
       "review": "https://trtq.org/review-male-excel",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#male-excel-4c658d375f48af"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#male-excel-4c658d375f48af"
     },
     {
       "quote_id": "male-excel-e9c5b43bde65e4",
@@ -1656,10 +2048,10 @@
       "first_payment_cents": 9900,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://maleexcel.com/treatments/hrt-costs/",
       "review": "https://trtq.org/review-male-excel",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#male-excel-e9c5b43bde65e4"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#male-excel-e9c5b43bde65e4"
     },
     {
       "quote_id": "male-excel-705fd0e3df98b7",
@@ -1680,10 +2072,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://maleexcel.com/treatments/hrt-costs/",
       "review": "https://trtq.org/review-male-excel",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#male-excel-705fd0e3df98b7"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#male-excel-705fd0e3df98b7"
     },
     {
       "quote_id": "male-excel-200d17de997020",
@@ -1704,10 +2096,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://maleexcel.com/treatments/hrt-costs/",
       "review": "https://trtq.org/review-male-excel",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#male-excel-200d17de997020"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#male-excel-200d17de997020"
     },
     {
       "quote_id": "male-excel-ec10deadbf89c3",
@@ -1728,10 +2120,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://maleexcel.com/treatments/hrt-costs/",
       "review": "https://trtq.org/review-male-excel",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#male-excel-ec10deadbf89c3"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#male-excel-ec10deadbf89c3"
     },
     {
       "quote_id": "marek-b8e918111f4d16",
@@ -1750,10 +2142,10 @@
       "first_payment_cents": 29900,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://marekhealth.com/treatments/testosterone-cypionate",
       "review": "https://trtq.org/review-marek",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#marek-b8e918111f4d16"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#marek-b8e918111f4d16"
     },
     {
       "quote_id": "marek-c63d9f91a66321",
@@ -1772,10 +2164,54 @@
       "first_payment_cents": 45000,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://marekhealth.com/treatments/testosterone-cypionate",
       "review": "https://trtq.org/review-marek",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#marek-c63d9f91a66321"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#marek-c63d9f91a66321"
+    },
+    {
+      "quote_id": "midi-aee64e82cb437e",
+      "provider": "midi",
+      "company": "Midi Health",
+      "service": "HRT",
+      "item": "Follow-up visit",
+      "kind": "evaluation",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 15000,
+      "unit": "visit",
+      "count": null,
+      "scope": "15-minute video visit · Returning patients",
+      "per_item_cents": null,
+      "first_payment_cents": 15000,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://www.joinmidi.com/pricing-insurance",
+      "review": "https://trtq.org/review-midi",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#midi-aee64e82cb437e"
+    },
+    {
+      "quote_id": "midi-c6d70e4ab9fc1b",
+      "provider": "midi",
+      "company": "Midi Health",
+      "service": "HRT",
+      "item": "First video visit",
+      "kind": "evaluation",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 25000,
+      "unit": "visit",
+      "count": null,
+      "scope": "30-minute consultation · 15-minute follow-up $150",
+      "per_item_cents": null,
+      "first_payment_cents": 25000,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://www.joinmidi.com/pricing-insurance",
+      "review": "https://trtq.org/review-midi",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#midi-c6d70e4ab9fc1b"
     },
     {
       "quote_id": "myfit-rx-8000328a3b56d2",
@@ -1796,10 +2232,10 @@
       "first_payment_cents": 59699,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://myfit-rx.com/programs/testosterone",
       "review": "https://trtq.org/review-myfit-rx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#myfit-rx-8000328a3b56d2"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#myfit-rx-8000328a3b56d2"
     },
     {
       "quote_id": "myfit-rx-e41f206ebebd21",
@@ -1820,10 +2256,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://myfit-rx.com/programs/testosterone",
       "review": "https://trtq.org/review-myfit-rx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#myfit-rx-e41f206ebebd21"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#myfit-rx-e41f206ebebd21"
     },
     {
       "quote_id": "myfit-rx-aa4d37844e8fb0",
@@ -1844,10 +2280,10 @@
       "first_payment_cents": 53699,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://myfit-rx.com/programs/testosterone",
       "review": "https://trtq.org/review-myfit-rx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#myfit-rx-aa4d37844e8fb0"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#myfit-rx-aa4d37844e8fb0"
     },
     {
       "quote_id": "myfit-rx-a6fed729a49862",
@@ -1868,10 +2304,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://myfit-rx.com/programs/testosterone",
       "review": "https://trtq.org/review-myfit-rx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#myfit-rx-a6fed729a49862"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#myfit-rx-a6fed729a49862"
     },
     {
       "quote_id": "new-blue-health-42452378e8130c",
@@ -1892,10 +2328,10 @@
       "first_payment_cents": 49800,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://newbluehealth.com/peptides/injectable-testosterone-protocol",
       "review": "https://trtq.org/review-new-blue-health",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#new-blue-health-42452378e8130c"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#new-blue-health-42452378e8130c"
     },
     {
       "quote_id": "new-blue-health-42484eef6a2be3",
@@ -1916,10 +2352,10 @@
       "first_payment_cents": 59700,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://newbluehealth.com/peptides/testosterone-cream-protocol",
       "review": "https://trtq.org/review-new-blue-health",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#new-blue-health-42484eef6a2be3"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#new-blue-health-42484eef6a2be3"
     },
     {
       "quote_id": "nrg-clinic-2e54156b280d2c",
@@ -1940,10 +2376,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://nrgclinic.com/pricing/",
       "review": "https://trtq.org/review-nrg-clinic",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#nrg-clinic-2e54156b280d2c"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#nrg-clinic-2e54156b280d2c"
     },
     {
       "quote_id": "nrg-clinic-8771c60423c45b",
@@ -1964,10 +2400,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://nrgclinic.com/pricing/",
       "review": "https://trtq.org/review-nrg-clinic",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#nrg-clinic-8771c60423c45b"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#nrg-clinic-8771c60423c45b"
     },
     {
       "quote_id": "nrg-clinic-c01ac60cefdc6f",
@@ -1986,10 +2422,10 @@
       "first_payment_cents": 7900,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://nrgclinic.com/pricing/",
       "review": "https://trtq.org/review-nrg-clinic",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#nrg-clinic-c01ac60cefdc6f"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#nrg-clinic-c01ac60cefdc6f"
     },
     {
       "quote_id": "nrg-clinic-a8a18464eac02e",
@@ -2008,10 +2444,56 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://nrgclinic.com/pricing/",
       "review": "https://trtq.org/review-nrg-clinic",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#nrg-clinic-a8a18464eac02e"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#nrg-clinic-a8a18464eac02e"
+    },
+    {
+      "quote_id": "nrg-clinic-d74225f7f35e26",
+      "provider": "nrg-clinic",
+      "company": "NRG Clinic",
+      "service": "HRT",
+      "item": "Estradiol capsules",
+      "kind": "treatment",
+      "drugs": [
+        "estradiol"
+      ],
+      "strength_mg": null,
+      "cents": 25500,
+      "unit": "3 months",
+      "count": null,
+      "scope": "90 capsules with shipping · Testing billed separately",
+      "per_item_cents": null,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://nrgclinic.com/pricing/",
+      "review": "https://trtq.org/review-nrg-clinic",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#nrg-clinic-d74225f7f35e26"
+    },
+    {
+      "quote_id": "nrg-clinic-216d8e9ea3bb42",
+      "provider": "nrg-clinic",
+      "company": "NRG Clinic",
+      "service": "HRT",
+      "item": "Lab panel and visit",
+      "kind": "evaluation",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 8900,
+      "unit": "panel",
+      "count": null,
+      "scope": "Labcorp draw and consultation · Home kit option $135",
+      "per_item_cents": null,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://nrgclinic.com/pricing/",
+      "review": "https://trtq.org/review-nrg-clinic",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#nrg-clinic-216d8e9ea3bb42"
     },
     {
       "quote_id": "nuform-c47e6c984a2d56",
@@ -2032,10 +2514,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.nuformhealth.com/trt",
       "review": "https://trtq.org/review-nuform",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#nuform-c47e6c984a2d56"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#nuform-c47e6c984a2d56"
     },
     {
       "quote_id": "nuform-eebc77b65fe817",
@@ -2054,10 +2536,10 @@
       "first_payment_cents": 19500,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.nuformhealth.com/diagnostic-labs",
       "review": "https://trtq.org/review-nuform",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#nuform-eebc77b65fe817"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#nuform-eebc77b65fe817"
     },
     {
       "quote_id": "oak-longevity-49991b985a5cbd",
@@ -2076,10 +2558,610 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.oaklovesyou.com/sexual-health",
       "review": "https://trtq.org/review-oak-longevity",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#oak-longevity-49991b985a5cbd"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oak-longevity-49991b985a5cbd"
+    },
+    {
+      "quote_id": "oakmd-872acc839af383",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "HRT",
+      "item": "Compounded estradiol cream",
+      "kind": "treatment",
+      "drugs": [
+        "estradiol"
+      ],
+      "strength_mg": null,
+      "cents": 10900,
+      "unit": "tube",
+      "count": null,
+      "scope": "0.01% vaginal cream · 42.5 g · Compounded preparation",
+      "per_item_cents": null,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/womens-health/hrt/estradiol-vaginal-cream/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-872acc839af383"
+    },
+    {
+      "quote_id": "oakmd-ec84f4b80519dc",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "TRT",
+      "item": "Testosterone cypionate",
+      "kind": "treatment",
+      "drugs": [
+        "testosterone"
+      ],
+      "strength_mg": null,
+      "cents": 39900,
+      "unit": "10 weeks",
+      "count": null,
+      "scope": "One-time package · 200 mg/mL · provider review, testing and supplies",
+      "per_item_cents": null,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/trt/testosterone-cypionate/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-ec84f4b80519dc"
+    },
+    {
+      "quote_id": "oakmd-7787788f0a01db",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "TRT",
+      "item": "Testosterone cypionate",
+      "kind": "treatment",
+      "drugs": [
+        "testosterone"
+      ],
+      "strength_mg": null,
+      "cents": 64900,
+      "unit": "20 weeks",
+      "count": null,
+      "scope": "One-time package · 200 mg/mL · provider review, testing and supplies",
+      "per_item_cents": null,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/trt/testosterone-cypionate/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-7787788f0a01db"
+    },
+    {
+      "quote_id": "oakmd-7b31e6c7874ee1",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Sildenafil 50 mg · 8 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "sildenafil"
+      ],
+      "strength_mg": 50,
+      "cents": 6900,
+      "unit": "month",
+      "count": 8,
+      "scope": "Compounded tablets · as needed · subscription",
+      "per_item_cents": 863,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/sildenafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-7b31e6c7874ee1"
+    },
+    {
+      "quote_id": "oakmd-e4f1738793ac7b",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Sildenafil 50 mg · 24 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "sildenafil"
+      ],
+      "strength_mg": 50,
+      "cents": 9900,
+      "unit": "3 months",
+      "count": 24,
+      "scope": "Compounded tablets · as needed · subscription",
+      "per_item_cents": 413,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/sildenafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-e4f1738793ac7b"
+    },
+    {
+      "quote_id": "oakmd-335588d07f1fa8",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Sildenafil 50 mg · 12 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "sildenafil"
+      ],
+      "strength_mg": 50,
+      "cents": 7900,
+      "unit": "month",
+      "count": 12,
+      "scope": "Compounded tablets · as needed · subscription",
+      "per_item_cents": 658,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/sildenafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-335588d07f1fa8"
+    },
+    {
+      "quote_id": "oakmd-5a3bbaa14f5441",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Sildenafil 50 mg · 36 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "sildenafil"
+      ],
+      "strength_mg": 50,
+      "cents": 12900,
+      "unit": "3 months",
+      "count": 36,
+      "scope": "Compounded tablets · as needed · subscription",
+      "per_item_cents": 358,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/sildenafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-5a3bbaa14f5441"
+    },
+    {
+      "quote_id": "oakmd-aa030edf3373b3",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Sildenafil 100 mg · 8 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "sildenafil"
+      ],
+      "strength_mg": 100,
+      "cents": 7900,
+      "unit": "month",
+      "count": 8,
+      "scope": "Compounded tablets · as needed · subscription",
+      "per_item_cents": 988,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/sildenafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-aa030edf3373b3"
+    },
+    {
+      "quote_id": "oakmd-bdb9e2382f22a7",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Sildenafil 100 mg · 24 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "sildenafil"
+      ],
+      "strength_mg": 100,
+      "cents": 11900,
+      "unit": "3 months",
+      "count": 24,
+      "scope": "Compounded tablets · as needed · subscription",
+      "per_item_cents": 496,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/sildenafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-bdb9e2382f22a7"
+    },
+    {
+      "quote_id": "oakmd-8f7b5668c57642",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Sildenafil 100 mg · 12 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "sildenafil"
+      ],
+      "strength_mg": 100,
+      "cents": 8900,
+      "unit": "month",
+      "count": 12,
+      "scope": "Compounded tablets · as needed · subscription",
+      "per_item_cents": 742,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/sildenafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-8f7b5668c57642"
+    },
+    {
+      "quote_id": "oakmd-8c46b56ae93b39",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Sildenafil 100 mg · 36 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "sildenafil"
+      ],
+      "strength_mg": 100,
+      "cents": 14900,
+      "unit": "3 months",
+      "count": 36,
+      "scope": "Compounded tablets · as needed · subscription",
+      "per_item_cents": 414,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/sildenafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-8c46b56ae93b39"
+    },
+    {
+      "quote_id": "oakmd-571f3c0b5c4b8a",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Tadalafil 10 mg · 8 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "tadalafil"
+      ],
+      "strength_mg": 10,
+      "cents": 7900,
+      "unit": "month",
+      "count": 8,
+      "scope": "Compounded tablets · as needed · subscription",
+      "per_item_cents": 988,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/tadalafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-571f3c0b5c4b8a"
+    },
+    {
+      "quote_id": "oakmd-40615314c4a6a6",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Tadalafil 10 mg · 24 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "tadalafil"
+      ],
+      "strength_mg": 10,
+      "cents": 11900,
+      "unit": "3 months",
+      "count": 24,
+      "scope": "Compounded tablets · as needed · subscription",
+      "per_item_cents": 496,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/tadalafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-40615314c4a6a6"
+    },
+    {
+      "quote_id": "oakmd-655e3df8f8c6da",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Tadalafil 10 mg · 12 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "tadalafil"
+      ],
+      "strength_mg": 10,
+      "cents": 8900,
+      "unit": "month",
+      "count": 12,
+      "scope": "Compounded tablets · as needed · subscription",
+      "per_item_cents": 742,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/tadalafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-655e3df8f8c6da"
+    },
+    {
+      "quote_id": "oakmd-76d6df7318b643",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Tadalafil 10 mg · 36 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "tadalafil"
+      ],
+      "strength_mg": 10,
+      "cents": 14900,
+      "unit": "3 months",
+      "count": 36,
+      "scope": "Compounded tablets · as needed · subscription",
+      "per_item_cents": 414,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/tadalafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-76d6df7318b643"
+    },
+    {
+      "quote_id": "oakmd-13160dc1093b21",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Tadalafil 20 mg · 8 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "tadalafil"
+      ],
+      "strength_mg": 20,
+      "cents": 7900,
+      "unit": "month",
+      "count": 8,
+      "scope": "Compounded tablets · as needed · subscription",
+      "per_item_cents": 988,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/tadalafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-13160dc1093b21"
+    },
+    {
+      "quote_id": "oakmd-cc85bf0f23c137",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Tadalafil 20 mg · 24 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "tadalafil"
+      ],
+      "strength_mg": 20,
+      "cents": 11900,
+      "unit": "3 months",
+      "count": 24,
+      "scope": "Compounded tablets · as needed · subscription",
+      "per_item_cents": 496,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/tadalafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-cc85bf0f23c137"
+    },
+    {
+      "quote_id": "oakmd-ce9a5e1c760e1b",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Tadalafil 20 mg · 12 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "tadalafil"
+      ],
+      "strength_mg": 20,
+      "cents": 8900,
+      "unit": "month",
+      "count": 12,
+      "scope": "Compounded tablets · as needed · subscription",
+      "per_item_cents": 742,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/tadalafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-ce9a5e1c760e1b"
+    },
+    {
+      "quote_id": "oakmd-a66187984c286c",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Tadalafil 20 mg · 36 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "tadalafil"
+      ],
+      "strength_mg": 20,
+      "cents": 14900,
+      "unit": "3 months",
+      "count": 36,
+      "scope": "Compounded tablets · as needed · subscription",
+      "per_item_cents": 414,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/tadalafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-a66187984c286c"
+    },
+    {
+      "quote_id": "oakmd-1810726f9ddab6",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Tadalafil 2.5 mg · 30 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "tadalafil"
+      ],
+      "strength_mg": 2.5,
+      "cents": 7900,
+      "unit": "month",
+      "count": 30,
+      "scope": "Compounded tablets · daily · subscription",
+      "per_item_cents": 263,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/tadalafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-1810726f9ddab6"
+    },
+    {
+      "quote_id": "oakmd-f5ba56b368ff7f",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Tadalafil 2.5 mg · 90 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "tadalafil"
+      ],
+      "strength_mg": 2.5,
+      "cents": 12900,
+      "unit": "3 months",
+      "count": 90,
+      "scope": "Compounded tablets · daily · subscription",
+      "per_item_cents": 143,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/tadalafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-f5ba56b368ff7f"
+    },
+    {
+      "quote_id": "oakmd-40d7dedc6ddb14",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Tadalafil 2.5 mg · 360 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "tadalafil"
+      ],
+      "strength_mg": 2.5,
+      "cents": 39900,
+      "unit": "12 months",
+      "count": 360,
+      "scope": "Compounded tablets · daily · subscription",
+      "per_item_cents": 111,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/tadalafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-40d7dedc6ddb14"
+    },
+    {
+      "quote_id": "oakmd-989bdc0fa93b5c",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Tadalafil 5 mg · 30 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "tadalafil"
+      ],
+      "strength_mg": 5,
+      "cents": 7900,
+      "unit": "month",
+      "count": 30,
+      "scope": "Compounded tablets · daily · subscription",
+      "per_item_cents": 263,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/tadalafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-989bdc0fa93b5c"
+    },
+    {
+      "quote_id": "oakmd-2fbfa43ab3688c",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Tadalafil 5 mg · 90 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "tadalafil"
+      ],
+      "strength_mg": 5,
+      "cents": 12900,
+      "unit": "3 months",
+      "count": 90,
+      "scope": "Compounded tablets · daily · subscription",
+      "per_item_cents": 143,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/tadalafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-2fbfa43ab3688c"
+    },
+    {
+      "quote_id": "oakmd-339e5cc56b3519",
+      "provider": "oakmd",
+      "company": "OakMD",
+      "service": "ED",
+      "item": "Tadalafil 5 mg · 360 tablets",
+      "kind": "treatment",
+      "drugs": [
+        "tadalafil"
+      ],
+      "strength_mg": 5,
+      "cents": 39900,
+      "unit": "12 months",
+      "count": 360,
+      "scope": "Compounded tablets · daily · subscription",
+      "per_item_cents": 111,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://oakmd.com/sexual-health/tadalafil/",
+      "review": "https://trtq.org/review-oakmd",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#oakmd-339e5cc56b3519"
     },
     {
       "quote_id": "peter-md-7d3c87c6567fff",
@@ -2100,10 +3182,10 @@
       "first_payment_cents": 94800,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://getpetermd.com/mens-trt/",
       "review": "https://trtq.org/review-peter-md",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#peter-md-7d3c87c6567fff"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#peter-md-7d3c87c6567fff"
     },
     {
       "quote_id": "peter-md-09ccecf5a90743",
@@ -2124,10 +3206,10 @@
       "first_payment_cents": 65400,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://getpetermd.com/mens-trt/",
       "review": "https://trtq.org/review-peter-md",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#peter-md-09ccecf5a90743"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#peter-md-09ccecf5a90743"
     },
     {
       "quote_id": "plexusdx-70a062e9941374",
@@ -2148,10 +3230,10 @@
       "first_payment_cents": 8700,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://plexusdx.com/products/sildenafil-tablets",
       "review": "https://trtq.org/review-plexusdx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#plexusdx-70a062e9941374"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#plexusdx-70a062e9941374"
     },
     {
       "quote_id": "plexusdx-4c45b3cb33a886",
@@ -2172,10 +3254,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://plexusdx.com/products/sildenafil-tablets",
       "review": "https://trtq.org/review-plexusdx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#plexusdx-4c45b3cb33a886"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#plexusdx-4c45b3cb33a886"
     },
     {
       "quote_id": "plexusdx-a7a0b93d357a2f",
@@ -2196,10 +3278,10 @@
       "first_payment_cents": 8700,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://plexusdx.com/products/tadalafil-tablets",
       "review": "https://trtq.org/review-plexusdx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#plexusdx-a7a0b93d357a2f"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#plexusdx-a7a0b93d357a2f"
     },
     {
       "quote_id": "plexusdx-9cadd27bb0cb10",
@@ -2220,10 +3302,82 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://plexusdx.com/products/tadalafil-tablets",
       "review": "https://trtq.org/review-plexusdx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#plexusdx-9cadd27bb0cb10"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#plexusdx-9cadd27bb0cb10"
+    },
+    {
+      "quote_id": "plexusdx-4b251815e89657",
+      "provider": "plexusdx",
+      "company": "PlexusDx",
+      "service": "HRT",
+      "item": "Estradiol tablets",
+      "kind": "treatment",
+      "drugs": [
+        "estradiol"
+      ],
+      "strength_mg": null,
+      "cents": 4900,
+      "unit": "month",
+      "count": 30,
+      "scope": "30 tablets · 0.5, 1 or 2 mg · Provider review and shipping included",
+      "per_item_cents": 163,
+      "first_payment_cents": 4900,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://plexusdx.com/products/estradiol-tablets",
+      "review": "https://trtq.org/review-plexusdx",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#plexusdx-4b251815e89657"
+    },
+    {
+      "quote_id": "plexusdx-43389c8db545ea",
+      "provider": "plexusdx",
+      "company": "PlexusDx",
+      "service": "HRT",
+      "item": "Estradiol tablets",
+      "kind": "treatment",
+      "drugs": [
+        "estradiol"
+      ],
+      "strength_mg": null,
+      "cents": 8700,
+      "unit": "3 months",
+      "count": 90,
+      "scope": "90 tablets · 0.5, 1 or 2 mg · Provider review and shipping included",
+      "per_item_cents": 97,
+      "first_payment_cents": 8700,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://plexusdx.com/products/estradiol-tablets",
+      "review": "https://trtq.org/review-plexusdx",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#plexusdx-43389c8db545ea"
+    },
+    {
+      "quote_id": "plexusdx-0b92373f93fb71",
+      "provider": "plexusdx",
+      "company": "PlexusDx",
+      "service": "HRT",
+      "item": "Vaginal estradiol cream",
+      "kind": "treatment",
+      "drugs": [
+        "estradiol"
+      ],
+      "strength_mg": null,
+      "cents": 6900,
+      "unit": "month",
+      "count": null,
+      "scope": "One tube · 0.01% · Provider visit and shipping included",
+      "per_item_cents": null,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://plexusdx.com/products/estradiol-vaginal-cream",
+      "review": "https://trtq.org/review-plexusdx",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#plexusdx-0b92373f93fb71"
     },
     {
       "quote_id": "prescribedrx-4ca0eeff1644cb",
@@ -2242,10 +3396,10 @@
       "first_payment_cents": 11900,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://prescribedrx.com/plans/injectable-testosterone/",
       "review": "https://trtq.org/review-prescribedrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#prescribedrx-4ca0eeff1644cb"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#prescribedrx-4ca0eeff1644cb"
     },
     {
       "quote_id": "prescribedrx-9b0c1287dfce65",
@@ -2264,10 +3418,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://prescribedrx.com/plans/injectable-testosterone/",
       "review": "https://trtq.org/review-prescribedrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#prescribedrx-9b0c1287dfce65"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#prescribedrx-9b0c1287dfce65"
     },
     {
       "quote_id": "prescribedrx-2c29bd0649abb4",
@@ -2288,10 +3442,10 @@
       "first_payment_cents": 50600,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://prescribedrx.com/plans/injectable-testosterone/",
       "review": "https://trtq.org/review-prescribedrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#prescribedrx-2c29bd0649abb4"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#prescribedrx-2c29bd0649abb4"
     },
     {
       "quote_id": "prescribedrx-f03abacc8e0bb3",
@@ -2312,10 +3466,10 @@
       "first_payment_cents": 50600,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://prescribedrx.com/plans/trt-cream/",
       "review": "https://trtq.org/review-prescribedrx",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#prescribedrx-f03abacc8e0bb3"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#prescribedrx-f03abacc8e0bb3"
     },
     {
       "quote_id": "protocolhrt-7d593fe95869c9",
@@ -2336,10 +3490,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://protocolhrt.com/testosterone",
       "review": "https://trtq.org/review-protocolhrt",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#protocolhrt-7d593fe95869c9"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#protocolhrt-7d593fe95869c9"
     },
     {
       "quote_id": "protocolhrt-23d5d9f236dc04",
@@ -2358,10 +3512,10 @@
       "first_payment_cents": 5900,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://protocolhrt.com/testosterone",
       "review": "https://trtq.org/review-protocolhrt",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#protocolhrt-23d5d9f236dc04"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#protocolhrt-23d5d9f236dc04"
     },
     {
       "quote_id": "protocolhrt-069f2f58ad3235",
@@ -2380,10 +3534,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://protocolhrt.com/testosterone",
       "review": "https://trtq.org/review-protocolhrt",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#protocolhrt-069f2f58ad3235"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#protocolhrt-069f2f58ad3235"
     },
     {
       "quote_id": "quad-medvi-bde5d48fe98d04",
@@ -2402,10 +3556,32 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://quad.medvi.org/",
       "review": "https://trtq.org/review-quad-medvi",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#quad-medvi-bde5d48fe98d04"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#quad-medvi-bde5d48fe98d04"
+    },
+    {
+      "quote_id": "quick-stop-7db2bcf1d8c7c7",
+      "provider": "quick-stop",
+      "company": "QuickStop Health",
+      "service": "HRT",
+      "item": "Initial consultation",
+      "kind": "evaluation",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 15000,
+      "unit": "visit",
+      "count": null,
+      "scope": "60-minute visit in California · Local pharmacy choice",
+      "per_item_cents": null,
+      "first_payment_cents": 15000,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://quickstophealth.com/menopause-care/",
+      "review": "https://trtq.org/review-quick-stop",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#quick-stop-7db2bcf1d8c7c7"
     },
     {
       "quote_id": "rex-md-a9c111679ba6f3",
@@ -2426,10 +3602,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://rexmd.com/our-medications/",
       "review": "https://trtq.org/review-rex-md",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#rex-md-a9c111679ba6f3"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#rex-md-a9c111679ba6f3"
     },
     {
       "quote_id": "rex-md-76a03eaa3498d7",
@@ -2450,10 +3626,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://rexmd.com/our-medications/",
       "review": "https://trtq.org/review-rex-md",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#rex-md-76a03eaa3498d7"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#rex-md-76a03eaa3498d7"
     },
     {
       "quote_id": "rex-md-63bde9c6156521",
@@ -2474,10 +3650,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://rexmd.com/our-medications/",
       "review": "https://trtq.org/review-rex-md",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#rex-md-63bde9c6156521"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#rex-md-63bde9c6156521"
     },
     {
       "quote_id": "rex-md-26a266e8c72469",
@@ -2498,10 +3674,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://rexmd.com/our-medications/",
       "review": "https://trtq.org/review-rex-md",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#rex-md-26a266e8c72469"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#rex-md-26a266e8c72469"
     },
     {
       "quote_id": "rex-md-28ca59a6a4dc23",
@@ -2522,10 +3698,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://rexmd.com/our-medications/",
       "review": "https://trtq.org/review-rex-md",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#rex-md-28ca59a6a4dc23"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#rex-md-28ca59a6a4dc23"
     },
     {
       "quote_id": "rex-md-6e8f17b8729b0f",
@@ -2546,10 +3722,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://rexmd.com/our-medications/",
       "review": "https://trtq.org/review-rex-md",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#rex-md-6e8f17b8729b0f"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#rex-md-6e8f17b8729b0f"
     },
     {
       "quote_id": "rex-md-e81868536e6fb4",
@@ -2570,10 +3746,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://rexmd.com/our-medications/",
       "review": "https://trtq.org/review-rex-md",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#rex-md-e81868536e6fb4"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#rex-md-e81868536e6fb4"
     },
     {
       "quote_id": "rodeo-meds-3509998dd655e0",
@@ -2597,10 +3773,10 @@
         "Triad Rx"
       ],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://rodeomeds.com/",
       "review": "https://trtq.org/review-rodeo-meds",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#rodeo-meds-3509998dd655e0"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#rodeo-meds-3509998dd655e0"
     },
     {
       "quote_id": "rodeo-meds-8a202e11ee7a33",
@@ -2624,10 +3800,78 @@
         "Triad Rx"
       ],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://rodeomeds.com/",
       "review": "https://trtq.org/review-rodeo-meds",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#rodeo-meds-8a202e11ee7a33"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#rodeo-meds-8a202e11ee7a33"
+    },
+    {
+      "quote_id": "rxcom-519790cbd91db9",
+      "provider": "rxcom",
+      "company": "Rx.com",
+      "service": "TRT",
+      "item": "Testosterone cypionate",
+      "kind": "treatment",
+      "drugs": [
+        "testosterone"
+      ],
+      "strength_mg": null,
+      "cents": 29400,
+      "unit": "3 months",
+      "count": null,
+      "scope": "Provider review, supplies and shipping · standard baseline labs extra",
+      "per_item_cents": null,
+      "first_payment_cents": 35900,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://rx.com/trt",
+      "review": "https://trtq.org/review-rxcom",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#rxcom-519790cbd91db9"
+    },
+    {
+      "quote_id": "rxcom-9dcee6fedac565",
+      "provider": "rxcom",
+      "company": "Rx.com",
+      "service": "TRT",
+      "item": "Initial lab panel",
+      "kind": "evaluation",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 6500,
+      "unit": "once",
+      "count": null,
+      "scope": "Partner lab · recent results may qualify",
+      "per_item_cents": null,
+      "first_payment_cents": 6500,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://rx.com/trt",
+      "review": "https://trtq.org/review-rxcom",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#rxcom-9dcee6fedac565"
+    },
+    {
+      "quote_id": "rxcom-e9a53d820e207e",
+      "provider": "rxcom",
+      "company": "Rx.com",
+      "service": "TRT",
+      "item": "At-home blood draw",
+      "kind": "treatment",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 14900,
+      "unit": "once",
+      "count": null,
+      "scope": "Optional alternative to the partner lab",
+      "per_item_cents": null,
+      "first_payment_cents": 14900,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://rx.com/trt",
+      "review": "https://trtq.org/review-rxcom",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#rxcom-e9a53d820e207e"
     },
     {
       "quote_id": "sildenafil-com-5b7d8c509632f2",
@@ -2648,10 +3892,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.sildenafil.com/product-selection/sildenafil-citrate-50-mg",
       "review": "https://trtq.org/review-sildenafil-com",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#sildenafil-com-5b7d8c509632f2"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#sildenafil-com-5b7d8c509632f2"
     },
     {
       "quote_id": "sildenafil-com-959bf33af6fd77",
@@ -2672,10 +3916,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.sildenafil.com/product-selection/sildenafil-citrate-50-mg",
       "review": "https://trtq.org/review-sildenafil-com",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#sildenafil-com-959bf33af6fd77"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#sildenafil-com-959bf33af6fd77"
     },
     {
       "quote_id": "sildenafil-com-ff7f7bb4e60fe6",
@@ -2696,10 +3940,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.sildenafil.com/product-selection/sildenafil-citrate-50-mg",
       "review": "https://trtq.org/review-sildenafil-com",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#sildenafil-com-ff7f7bb4e60fe6"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#sildenafil-com-ff7f7bb4e60fe6"
     },
     {
       "quote_id": "sildenafil-com-cab27d84c1086e",
@@ -2720,10 +3964,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.sildenafil.com/product-selection/sildenafil-citrate-50-mg",
       "review": "https://trtq.org/review-sildenafil-com",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#sildenafil-com-cab27d84c1086e"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#sildenafil-com-cab27d84c1086e"
     },
     {
       "quote_id": "sildenafil-com-cbfb28b89ae12a",
@@ -2744,10 +3988,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.sildenafil.com/product-selection/sildenafil-citrate-100-mg",
       "review": "https://trtq.org/review-sildenafil-com",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#sildenafil-com-cbfb28b89ae12a"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#sildenafil-com-cbfb28b89ae12a"
     },
     {
       "quote_id": "sildenafil-com-baebc1c1947a9e",
@@ -2768,10 +4012,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.sildenafil.com/product-selection/sildenafil-citrate-100-mg",
       "review": "https://trtq.org/review-sildenafil-com",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#sildenafil-com-baebc1c1947a9e"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#sildenafil-com-baebc1c1947a9e"
     },
     {
       "quote_id": "sildenafil-com-ca8848de6cedac",
@@ -2792,10 +4036,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.sildenafil.com/product-selection/sildenafil-citrate-100-mg",
       "review": "https://trtq.org/review-sildenafil-com",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#sildenafil-com-ca8848de6cedac"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#sildenafil-com-ca8848de6cedac"
     },
     {
       "quote_id": "sildenafil-com-58a5cdff0cbf32",
@@ -2816,10 +4060,10 @@
       "first_payment_cents": 10560,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.sildenafil.com/product-selection/sildenafil-citrate-100-mg",
       "review": "https://trtq.org/review-sildenafil-com",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#sildenafil-com-58a5cdff0cbf32"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#sildenafil-com-58a5cdff0cbf32"
     },
     {
       "quote_id": "sildenafil-com-b220fe506e3972",
@@ -2840,10 +4084,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.sildenafil.com/product-selection/tadalafi-generic-10-mg",
       "review": "https://trtq.org/review-sildenafil-com",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#sildenafil-com-b220fe506e3972"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#sildenafil-com-b220fe506e3972"
     },
     {
       "quote_id": "sildenafil-com-9256ff359b0eab",
@@ -2864,10 +4108,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.sildenafil.com/product-selection/tadalafi-generic-10-mg",
       "review": "https://trtq.org/review-sildenafil-com",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#sildenafil-com-9256ff359b0eab"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#sildenafil-com-9256ff359b0eab"
     },
     {
       "quote_id": "sildenafil-com-e0aecaa1e40b6e",
@@ -2888,10 +4132,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.sildenafil.com/product-selection/tadalafi-generic-10-mg",
       "review": "https://trtq.org/review-sildenafil-com",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#sildenafil-com-e0aecaa1e40b6e"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#sildenafil-com-e0aecaa1e40b6e"
     },
     {
       "quote_id": "sildenafil-com-8057f509f93fd6",
@@ -2912,10 +4156,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.sildenafil.com/product-selection/tadalafi-generic-10-mg",
       "review": "https://trtq.org/review-sildenafil-com",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#sildenafil-com-8057f509f93fd6"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#sildenafil-com-8057f509f93fd6"
     },
     {
       "quote_id": "sildenafil-com-42351c073cde1b",
@@ -2936,10 +4180,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.sildenafil.com/product-selection/tadalafi-generic-20-mg",
       "review": "https://trtq.org/review-sildenafil-com",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#sildenafil-com-42351c073cde1b"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#sildenafil-com-42351c073cde1b"
     },
     {
       "quote_id": "sildenafil-com-d77dba902964b0",
@@ -2960,10 +4204,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.sildenafil.com/product-selection/tadalafi-generic-20-mg",
       "review": "https://trtq.org/review-sildenafil-com",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#sildenafil-com-d77dba902964b0"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#sildenafil-com-d77dba902964b0"
     },
     {
       "quote_id": "sildenafil-com-bcd7b975e5173e",
@@ -2984,10 +4228,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.sildenafil.com/product-selection/tadalafi-generic-20-mg",
       "review": "https://trtq.org/review-sildenafil-com",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#sildenafil-com-bcd7b975e5173e"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#sildenafil-com-bcd7b975e5173e"
     },
     {
       "quote_id": "sildenafil-com-88b91a1aab35fe",
@@ -3008,10 +4252,10 @@
       "first_payment_cents": 10560,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.sildenafil.com/product-selection/tadalafi-generic-20-mg",
       "review": "https://trtq.org/review-sildenafil-com",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#sildenafil-com-88b91a1aab35fe"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#sildenafil-com-88b91a1aab35fe"
     },
     {
       "quote_id": "strut-health-788912278cf834",
@@ -3032,10 +4276,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.struthealth.com/sexual-health/sildenafil",
       "review": "https://trtq.org/review-strut-health",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#strut-health-788912278cf834"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#strut-health-788912278cf834"
     },
     {
       "quote_id": "strut-health-834653d7cf3a2c",
@@ -3056,10 +4300,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.struthealth.com/sexual-health/sildenafil",
       "review": "https://trtq.org/review-strut-health",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#strut-health-834653d7cf3a2c"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#strut-health-834653d7cf3a2c"
     },
     {
       "quote_id": "strut-health-41a5f001a2b5de",
@@ -3080,10 +4324,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.struthealth.com/sexual-health/sildenafil",
       "review": "https://trtq.org/review-strut-health",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#strut-health-41a5f001a2b5de"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#strut-health-41a5f001a2b5de"
     },
     {
       "quote_id": "strut-health-3914ced1116caa",
@@ -3104,10 +4348,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.struthealth.com/sexual-health/tadalafil",
       "review": "https://trtq.org/review-strut-health",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#strut-health-3914ced1116caa"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#strut-health-3914ced1116caa"
     },
     {
       "quote_id": "strut-health-f189024d7c981a",
@@ -3128,10 +4372,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.struthealth.com/sexual-health/tadalafil",
       "review": "https://trtq.org/review-strut-health",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#strut-health-f189024d7c981a"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#strut-health-f189024d7c981a"
     },
     {
       "quote_id": "taurus-meds-2dbb4ab2ce8412",
@@ -3152,10 +4396,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://taurusmeds.com/shop/testosterone-cypionate",
       "review": "https://trtq.org/review-taurus-meds",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#taurus-meds-2dbb4ab2ce8412"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#taurus-meds-2dbb4ab2ce8412"
     },
     {
       "quote_id": "taurus-meds-6b47aa0170d32a",
@@ -3174,10 +4418,10 @@
       "first_payment_cents": 4900,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://taurusmeds.com/shop/testosterone-cypionate",
       "review": "https://trtq.org/review-taurus-meds",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#taurus-meds-6b47aa0170d32a"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#taurus-meds-6b47aa0170d32a"
     },
     {
       "quote_id": "trt-kingdom-3c5daabcab9233",
@@ -3198,10 +4442,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://trtkingdom.com/products/hormone-therapy-testosterone-cypionate-therapy",
       "review": "https://trtq.org/review-trt-kingdom",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#trt-kingdom-3c5daabcab9233"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#trt-kingdom-3c5daabcab9233"
     },
     {
       "quote_id": "trt-kingdom-05bc81b89fd952",
@@ -3222,10 +4466,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://trtkingdom.com/products/hormone-therapy-testosterone-cypionate-therapy",
       "review": "https://trtq.org/review-trt-kingdom",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#trt-kingdom-05bc81b89fd952"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#trt-kingdom-05bc81b89fd952"
     },
     {
       "quote_id": "trt-kingdom-88c686bf7aa226",
@@ -3246,10 +4490,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://trtkingdom.com/products/hormone-therapy-testosterone-cypionate-therapy",
       "review": "https://trtq.org/review-trt-kingdom",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#trt-kingdom-88c686bf7aa226"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#trt-kingdom-88c686bf7aa226"
     },
     {
       "quote_id": "trt-nation-b23298a444e8f0",
@@ -3270,10 +4514,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://trtnation.com/trt-nation-cost-process/",
       "review": "https://trtq.org/review-trt-nation",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#trt-nation-b23298a444e8f0"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#trt-nation-b23298a444e8f0"
     },
     {
       "quote_id": "trt-nation-595fc79daa0444",
@@ -3292,10 +4536,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://trtnation.com/trt-nation-cost-process/",
       "review": "https://trtq.org/review-trt-nation",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#trt-nation-595fc79daa0444"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#trt-nation-595fc79daa0444"
     },
     {
       "quote_id": "upgrades-5aa41aacca5d90",
@@ -3316,10 +4560,10 @@
       "first_payment_cents": 54600,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.upgradeshealth.com/hormones/trt/",
       "review": "https://trtq.org/review-upgrades",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#upgrades-5aa41aacca5d90"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#upgrades-5aa41aacca5d90"
     },
     {
       "quote_id": "upgrades-7dbe43840e1eb4",
@@ -3340,10 +4584,10 @@
       "first_payment_cents": 30800,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.upgradeshealth.com/hormones/trt/",
       "review": "https://trtq.org/review-upgrades",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#upgrades-7dbe43840e1eb4"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#upgrades-7dbe43840e1eb4"
     },
     {
       "quote_id": "upgrades-a261c80d44d8d5",
@@ -3362,10 +4606,10 @@
       "first_payment_cents": 9900,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.upgradeshealth.com/hormones/trt/",
       "review": "https://trtq.org/review-upgrades",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#upgrades-a261c80d44d8d5"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#upgrades-a261c80d44d8d5"
     },
     {
       "quote_id": "upgrades-bb15f5b1ee74ab",
@@ -3384,10 +4628,56 @@
       "first_payment_cents": 6000,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://www.upgradeshealth.com/hormones/trt/",
       "review": "https://trtq.org/review-upgrades",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#upgrades-bb15f5b1ee74ab"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#upgrades-bb15f5b1ee74ab"
+    },
+    {
+      "quote_id": "uvg-health-3fb429f1180194",
+      "provider": "uvg-health",
+      "company": "UVG Health",
+      "service": "TRT",
+      "item": "Testosterone cypionate",
+      "kind": "treatment",
+      "drugs": [
+        "testosterone"
+      ],
+      "strength_mg": null,
+      "cents": 59700,
+      "unit": "12 weeks",
+      "count": null,
+      "scope": "Starting price · review and shipping included",
+      "per_item_cents": null,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://uvghealth.com/products/testosterone-cypionate",
+      "review": "https://trtq.org/review-uvg-health",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#uvg-health-3fb429f1180194"
+    },
+    {
+      "quote_id": "uvg-health-509f14d3ea682e",
+      "provider": "uvg-health",
+      "company": "UVG Health",
+      "service": "TRT",
+      "item": "Initial lab panel",
+      "kind": "evaluation",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 12000,
+      "unit": "once",
+      "count": null,
+      "scope": "Quest draw or upload accepted recent results",
+      "per_item_cents": null,
+      "first_payment_cents": 12000,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://uvghealth.com/products/testosterone-cypionate",
+      "review": "https://trtq.org/review-uvg-health",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#uvg-health-509f14d3ea682e"
     },
     {
       "quote_id": "vevamd-d48999e3c25cf9",
@@ -3408,10 +4698,10 @@
       "first_payment_cents": 38700,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://vevamd.com/trt/cost",
       "review": "https://trtq.org/review-vevamd",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#vevamd-d48999e3c25cf9"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#vevamd-d48999e3c25cf9"
     },
     {
       "quote_id": "vevamd-5a5775abf2f0e1",
@@ -3432,10 +4722,10 @@
       "first_payment_cents": 24800,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://vevamd.com/trt/cost",
       "review": "https://trtq.org/review-vevamd",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#vevamd-5a5775abf2f0e1"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#vevamd-5a5775abf2f0e1"
     },
     {
       "quote_id": "vevamd-233dafad5ad5c6",
@@ -3454,10 +4744,10 @@
       "first_payment_cents": 9900,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://vevamd.com/trt/cost",
       "review": "https://trtq.org/review-vevamd",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#vevamd-233dafad5ad5c6"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#vevamd-233dafad5ad5c6"
     },
     {
       "quote_id": "viking-47d396470a04a6",
@@ -3478,10 +4768,56 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2026-12-31",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://vikingalternative.com/facts/trt-cost/",
       "review": "https://trtq.org/review-viking",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#viking-47d396470a04a6"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#viking-47d396470a04a6"
+    },
+    {
+      "quote_id": "winona-80b48739e58310",
+      "provider": "winona",
+      "company": "Winona",
+      "service": "HRT",
+      "item": "Estradiol patch",
+      "kind": "treatment",
+      "drugs": [
+        "estradiol"
+      ],
+      "strength_mg": null,
+      "cents": 14900,
+      "unit": "month",
+      "count": null,
+      "scope": "Starting subscription price · Standard shipping included",
+      "per_item_cents": null,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://bywinona.com/product/estrogen-patch",
+      "review": "https://trtq.org/review-winona",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#winona-80b48739e58310"
+    },
+    {
+      "quote_id": "wisp-ee0b6c437ed160",
+      "provider": "wisp",
+      "company": "Wisp",
+      "service": "HRT",
+      "item": "Menopause consultation",
+      "kind": "evaluation",
+      "drugs": [],
+      "strength_mg": null,
+      "cents": 3300,
+      "unit": "month",
+      "count": null,
+      "scope": "Starting monthly rate · Medication paid at your pharmacy",
+      "per_item_cents": null,
+      "first_payment_cents": null,
+      "network": [],
+      "checked": "2027-01-01",
+      "edition": "2027-01-01-08",
+      "source": "https://hellowisp.com/products/menopause-consult",
+      "review": "https://trtq.org/review-wisp",
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#wisp-ee0b6c437ed160"
     },
     {
       "quote_id": "yes-clinic-42039245c0977e",
@@ -3502,10 +4838,10 @@
       "first_payment_cents": null,
       "network": [],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://yesclinic.com/product/trt/",
       "review": "https://trtq.org/review-yes-clinic",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#yes-clinic-42039245c0977e"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#yes-clinic-42039245c0977e"
     },
     {
       "quote_id": "ziphealth-e2d3fd8b009ae1",
@@ -3524,12 +4860,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 375,
       "first_payment_cents": 3000,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-e2d3fd8b009ae1"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-e2d3fd8b009ae1"
     },
     {
       "quote_id": "ziphealth-627b24ee87e8d2",
@@ -3548,12 +4886,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 300,
       "first_payment_cents": 4800,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-627b24ee87e8d2"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-627b24ee87e8d2"
     },
     {
       "quote_id": "ziphealth-777e8114bca74d",
@@ -3572,12 +4912,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 250,
       "first_payment_cents": 6000,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-777e8114bca74d"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-777e8114bca74d"
     },
     {
       "quote_id": "ziphealth-8d96ce3d82cca3",
@@ -3596,12 +4938,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 200,
       "first_payment_cents": 6400,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-8d96ce3d82cca3"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-8d96ce3d82cca3"
     },
     {
       "quote_id": "ziphealth-8d48fc851b4654",
@@ -3620,12 +4964,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 150,
       "first_payment_cents": 9600,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-8d48fc851b4654"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-8d48fc851b4654"
     },
     {
       "quote_id": "ziphealth-52e7f016690b16",
@@ -3644,12 +4990,14 @@
       "scope": "Generic oral tablets · daily · one-time order · consultation included · standard shipping included",
       "per_item_cents": 200,
       "first_payment_cents": 6000,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-52e7f016690b16"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-52e7f016690b16"
     },
     {
       "quote_id": "ziphealth-eb4ea4d21a04db",
@@ -3668,12 +5016,14 @@
       "scope": "Generic oral tablets · daily · one-time order · consultation included · standard shipping included",
       "per_item_cents": 150,
       "first_payment_cents": 9000,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-eb4ea4d21a04db"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-eb4ea4d21a04db"
     },
     {
       "quote_id": "ziphealth-4c098cdce2114f",
@@ -3692,12 +5042,14 @@
       "scope": "Generic oral tablets · daily · one-time order · consultation included · standard shipping included",
       "per_item_cents": 125,
       "first_payment_cents": 11250,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-4c098cdce2114f"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-4c098cdce2114f"
     },
     {
       "quote_id": "ziphealth-afe2cc12483424",
@@ -3716,12 +5068,14 @@
       "scope": "Generic oral tablets · daily · one-time order · consultation included · standard shipping included",
       "per_item_cents": 250,
       "first_payment_cents": 7500,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-afe2cc12483424"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-afe2cc12483424"
     },
     {
       "quote_id": "ziphealth-115ddfd30447f1",
@@ -3740,12 +5094,14 @@
       "scope": "Generic oral tablets · daily · one-time order · consultation included · standard shipping included",
       "per_item_cents": 200,
       "first_payment_cents": 12000,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-115ddfd30447f1"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-115ddfd30447f1"
     },
     {
       "quote_id": "ziphealth-2e5900c62f0af2",
@@ -3764,12 +5120,14 @@
       "scope": "Generic oral tablets · daily · one-time order · consultation included · standard shipping included",
       "per_item_cents": 150,
       "first_payment_cents": 13500,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-2e5900c62f0af2"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-2e5900c62f0af2"
     },
     {
       "quote_id": "ziphealth-a8ccff621e0b20",
@@ -3788,12 +5146,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 450,
       "first_payment_cents": 3600,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-a8ccff621e0b20"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-a8ccff621e0b20"
     },
     {
       "quote_id": "ziphealth-613c013c7ab0b9",
@@ -3812,12 +5172,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 400,
       "first_payment_cents": 6400,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-613c013c7ab0b9"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-613c013c7ab0b9"
     },
     {
       "quote_id": "ziphealth-555c5e6b58febf",
@@ -3836,12 +5198,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 350,
       "first_payment_cents": 8400,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-555c5e6b58febf"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-555c5e6b58febf"
     },
     {
       "quote_id": "ziphealth-66645db8ab78c3",
@@ -3860,12 +5224,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 300,
       "first_payment_cents": 9600,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-66645db8ab78c3"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-66645db8ab78c3"
     },
     {
       "quote_id": "ziphealth-2eb5b2f353186d",
@@ -3884,12 +5250,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 250,
       "first_payment_cents": 16000,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-2eb5b2f353186d"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-2eb5b2f353186d"
     },
     {
       "quote_id": "ziphealth-ae9a10f679381f",
@@ -3908,12 +5276,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 550,
       "first_payment_cents": 4400,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-ae9a10f679381f"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-ae9a10f679381f"
     },
     {
       "quote_id": "ziphealth-4c9e11d3277288",
@@ -3932,12 +5302,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 450,
       "first_payment_cents": 7200,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-4c9e11d3277288"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-4c9e11d3277288"
     },
     {
       "quote_id": "ziphealth-336e5701d271f1",
@@ -3956,12 +5328,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 400,
       "first_payment_cents": 9600,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-336e5701d271f1"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-336e5701d271f1"
     },
     {
       "quote_id": "ziphealth-58a5cdff0cbf32",
@@ -3980,12 +5354,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 350,
       "first_payment_cents": 11200,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-58a5cdff0cbf32"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-58a5cdff0cbf32"
     },
     {
       "quote_id": "ziphealth-79200c4647a57f",
@@ -4004,12 +5380,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 300,
       "first_payment_cents": 19200,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-79200c4647a57f"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-79200c4647a57f"
     },
     {
       "quote_id": "ziphealth-8edc2ef2155377",
@@ -4028,12 +5406,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 450,
       "first_payment_cents": 3600,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-8edc2ef2155377"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-8edc2ef2155377"
     },
     {
       "quote_id": "ziphealth-10720cde438f83",
@@ -4052,12 +5432,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 400,
       "first_payment_cents": 6400,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-10720cde438f83"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-10720cde438f83"
     },
     {
       "quote_id": "ziphealth-f6ab9356396caf",
@@ -4076,12 +5458,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 350,
       "first_payment_cents": 8400,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-f6ab9356396caf"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-f6ab9356396caf"
     },
     {
       "quote_id": "ziphealth-2b1d00c4a29cb9",
@@ -4100,12 +5484,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 300,
       "first_payment_cents": 9600,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-2b1d00c4a29cb9"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-2b1d00c4a29cb9"
     },
     {
       "quote_id": "ziphealth-58c11c16c6335f",
@@ -4124,12 +5510,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 250,
       "first_payment_cents": 16000,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-58c11c16c6335f"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-58c11c16c6335f"
     },
     {
       "quote_id": "ziphealth-41a2348b537903",
@@ -4148,12 +5536,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 550,
       "first_payment_cents": 4400,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-41a2348b537903"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-41a2348b537903"
     },
     {
       "quote_id": "ziphealth-2c531209ea6a54",
@@ -4172,12 +5562,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 450,
       "first_payment_cents": 7200,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-2c531209ea6a54"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-2c531209ea6a54"
     },
     {
       "quote_id": "ziphealth-5207c81fe93804",
@@ -4196,12 +5588,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 400,
       "first_payment_cents": 9600,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-5207c81fe93804"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-5207c81fe93804"
     },
     {
       "quote_id": "ziphealth-88b91a1aab35fe",
@@ -4220,12 +5614,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 350,
       "first_payment_cents": 11200,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-88b91a1aab35fe"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-88b91a1aab35fe"
     },
     {
       "quote_id": "ziphealth-06bd0b130acc0c",
@@ -4244,12 +5640,14 @@
       "scope": "Generic oral tablets · as needed · one-time order · consultation included · standard shipping included",
       "per_item_cents": 300,
       "first_payment_cents": 19200,
-      "network": [],
+      "network": [
+        "ZipHealth Inc."
+      ],
       "checked": "2027-01-01",
-      "edition": "2027-01-01-07",
+      "edition": "2027-01-01-08",
       "source": "https://support.ziphealth.co/en/articles/940649-ziphealth-prices",
       "review": "https://trtq.org/review-ziphealth",
-      "citation": "https://trtq.org/research-data/quotes-2027-01-01-07.json#ziphealth-06bd0b130acc0c"
+      "citation": "https://trtq.org/research-data/quotes-2027-01-01-08.json#ziphealth-06bd0b130acc0c"
     }
   ]
 }

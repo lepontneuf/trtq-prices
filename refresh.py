@@ -26,7 +26,7 @@ require(datetime.date.fromisoformat(data['checked'])>=datetime.date.fromisoforma
 require(re.fullmatch(re.escape(data['checked'])+r'-\d{2}',data['edition']) and data['edition']>=old['edition'])
 rows = data['records']
 require(len(rows)>=len(old['records'])*0.8 and len({r['quote_id'] for r in rows})==len(rows))
-require({r['service'] for r in rows}=={'TRT','ED'})
+require({r['service'] for r in rows}=={'TRT','ED','HRT'})
 out=io.StringIO()
 writer=csv.writer(out, quoting=csv.QUOTE_ALL)
 keys=list(old['records'][0])
@@ -54,3 +54,4 @@ elif raw!=local:
     for f,b in zip(files,raw):
         pathlib.Path(f).write_bytes(b)
 print(data['edition'],len(rows),'validated records')
+

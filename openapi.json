@@ -2,8 +2,8 @@
   "openapi": "3.1.0",
   "info": {
     "title": "TRTq public prices",
-    "version": "1.0.0",
-    "description": "US telehealth charges for TRT and ED, including terms, sources and unknown amounts. Values in US cents. For research only."
+    "version": "1.1.0",
+    "description": "US telehealth charges for TRT, ED and HRT, including terms, sources and unknown amounts. Values in US cents. For research only."
   },
   "servers": [
     {
@@ -23,15 +23,26 @@
             "schema": {
               "type": "string",
               "enum": [
+                "allara",
+                "alloy",
                 "alpha-md",
+                "amsara",
                 "avono",
+                "balance-hormone",
                 "bluechew",
                 "clevir-health",
                 "costrx",
+                "eastside",
+                "elektra",
+                "essential-menopause",
+                "evernow",
                 "feel30",
+                "for-menopause-care",
                 "forva",
                 "gala",
+                "gennev",
                 "goodrx",
+                "heat-wave",
                 "henry",
                 "hims",
                 "hone-health",
@@ -40,26 +51,33 @@
                 "magnusrx",
                 "male-excel",
                 "marek",
+                "midi",
                 "myfit-rx",
                 "new-blue-health",
                 "nrg-clinic",
                 "nuform",
                 "oak-longevity",
+                "oakmd",
                 "peter-md",
                 "plexusdx",
                 "prescribedrx",
                 "protocolhrt",
                 "quad-medvi",
+                "quick-stop",
                 "rex-md",
                 "rodeo-meds",
+                "rxcom",
                 "sildenafil-com",
                 "strut-health",
                 "taurus-meds",
                 "trt-kingdom",
                 "trt-nation",
                 "upgrades",
+                "uvg-health",
                 "vevamd",
                 "viking",
+                "winona",
+                "wisp",
                 "yes-clinic",
                 "ziphealth"
               ]
@@ -73,6 +91,7 @@
               "type": "string",
               "enum": [
                 "ED",
+                "HRT",
                 "TRT"
               ]
             }
@@ -146,7 +165,10 @@
             "schema": {
               "type": "string",
               "enum": [
+                "10 weeks",
                 "12 months",
+                "12 weeks",
+                "20 weeks",
                 "3 months",
                 "30 days",
                 "4 weeks",
@@ -160,8 +182,10 @@
                 "panel",
                 "pill",
                 "quarter",
+                "tube",
                 "use",
-                "vial"
+                "vial",
+                "visit"
               ]
             }
           },
@@ -172,6 +196,7 @@
             "schema": {
               "type": "string",
               "enum": [
+                "estradiol",
                 "sildenafil",
                 "tadalafil",
                 "testosterone"
@@ -198,11 +223,13 @@
               "enum": [
                 "AnazaoHealth Corporation",
                 "Apostrophe Pharmacy LLC",
+                "BLEND Pharmacy",
                 "Birdi, Inc.",
                 "CostPlus",
                 "Curexa",
                 "Empower Pharmacy",
                 "Fuze Health Inc.",
+                "Gogo Pharmacy",
                 "Hallandale Pharmacy",
                 "Health Warehouse",
                 "HealthDyne, LLC",
@@ -215,7 +242,8 @@
                 "Triad Rx",
                 "VIOS Compounding",
                 "VitaScripts Pharmacy",
-                "XeCare LLC"
+                "XeCare LLC",
+                "ZipHealth Inc."
               ],
               "description": "Provider network only. Does not confirm a dispensing assignment."
             }

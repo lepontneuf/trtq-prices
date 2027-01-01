@@ -1,7 +1,7 @@
 {
   "aid": "trtq.org:prices",
   "name": "TRTq",
-  "description": "US telehealth charges for TRT and ED, including terms, sources and unknown amounts. Values in US cents. For research only.",
+  "description": "US telehealth charges for TRT, ED and HRT, including terms, sources and unknown amounts. Values in US cents. For research only.",
   "url": "https://trtq.org/apis.json",
   "created": "2026-12-31",
   "modified": "2027-01-01",
@@ -9,7 +9,7 @@
   "apis": [
     {
       "name": "TRTq public prices",
-      "description": "US telehealth charges for TRT and ED, including terms, sources and unknown amounts. Values in US cents. For research only.",
+      "description": "US telehealth charges for TRT, ED and HRT, including terms, sources and unknown amounts. Values in US cents. For research only.",
       "baseURL": "https://trtq.org/api/quotes",
       "properties": [
         {
